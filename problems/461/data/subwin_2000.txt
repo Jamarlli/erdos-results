@@ -1,0 +1,9 @@
+t=2000 K=1.0 threshold t/K=2000.0; overall bad fraction 0.301; random-n bad fraction (exact) 0.398; random samples R=20
+p-range             #mult  bad%(all)  random(all,exact)  bad%(unstacked)  random(unstacked,R)  stacked%
+(    2.0,   44.7]    2281      50.8          54.9            50.8              55.1           0.0
+(   44.7,   95.6]     302      73.8          70.4            34.2              43.6          60.3
+(   95.6,  204.5]     308      83.8          76.0            43.8              55.2          71.1
+(  204.5,  437.3]     239      96.2          81.7            74.3              64.7          85.4
+(  437.3, 2000.0]     403     100.0          89.5           100.0              79.5          88.6
+positions free of primes > sqrt t: 1360 = 0.680 t ; bad among them 0.074
+positions with >=2 primes > sqrt t: 350

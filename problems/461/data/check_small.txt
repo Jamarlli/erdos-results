@@ -1,0 +1,8 @@
+t=200 digits(n)=171 f_claimed=87 f_direct=87 ratio=0.435000
+sympy route agrees
+OK
+t=200 digits(n)=172 f_claimed=87 f_direct=88 ratio=0.440000
+t=400 digits(n)=334 f_claimed=168 f_direct=168 ratio=0.420000
+sympy route agrees
+OK
+t=400 digits(n)=334 f_claimed=168 f_direct=170 ratio=0.425000

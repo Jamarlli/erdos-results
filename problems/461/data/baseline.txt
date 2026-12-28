@@ -1,0 +1,4 @@
+t=200 samples=400: mean f/t=0.6992  min f/t=0.6450  mean #(s>=t)/t=0.3890  exact E#(s>=t)/t=0.3898
+t=400 samples=300: mean f/t=0.6757  min f/t=0.6325  mean #(s>=t)/t=0.3879  exact E#(s>=t)/t=0.3887
+t=2000 samples=150: mean f/t=0.6398  min f/t=0.6280  mean #(s>=t)/t=0.3974  exact E#(s>=t)/t=0.3975
+t=4000 samples=80: mean f/t=0.6272  min f/t=0.6178  mean #(s>=t)/t=0.3999  exact E#(s>=t)/t=0.4004

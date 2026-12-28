@@ -1,0 +1,2 @@
+t=400 K=20 best B=164 ratio=0.4100
+t=1600 K=40 best B=697 ratio=0.4356

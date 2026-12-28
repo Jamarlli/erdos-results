@@ -1,0 +1,4 @@
+t=2000 digits(n)=1709 f_claimed=763 f_direct=763 ratio=0.381500
+OK
+t=2000 digits(n)=1709 f=763 ratio=0.381500
+OK

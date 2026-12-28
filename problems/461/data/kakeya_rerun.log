@@ -1,0 +1,5 @@
+t=400 lo=20.0 primes=70 iters=200000000 best|U|=87 ratio=0.2175
+t=400 lo=20.0 primes=70 iters=200000000 best|U|=87 ratio=0.2175
+t=400 lo=20.0 primes=70 iters=200000000 best|U|=86 ratio=0.2150
+t=1600 lo=40.0 primes=239 iters=2212898816 best|U|=400 ratio=0.2500
+t=6400 lo=80.0 primes=812 iters=2710053888 best|U|=1637 ratio=0.2558

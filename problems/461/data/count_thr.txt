@@ -1,0 +1,8 @@
+t=400 T=20: count(s>=T)=164 claimed=164 (0.4100 t); f=180
+t=1600 T=40: count(s>=T)=697 claimed=697 (0.4356 t); f=732
+t=100 T=25: count(s>=T)=27 claimed=27 (0.2700 t); f=51
+t=200 T=50: count(s>=T)=50 claimed=50 (0.2500 t); f=96
+t=400 T=100: count(s>=T)=91 claimed=91 (0.2275 t); f=181
+t=100 T=12.5: count(s>=T)=36 claimed=36 (0.3600 t); f=48
+t=200 T=25: count(s>=T)=65 claimed=65 (0.3250 t); f=89
+t=400 T=50: count(s>=T)=126 claimed=126 (0.3150 t); f=175

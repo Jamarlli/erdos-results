@@ -1,0 +1,2 @@
+t=4000 digits(n)=3432 f_claimed=1617 f_direct=1617 ratio=0.404250
+OK

@@ -1,0 +1,5 @@
+kak400_s1.txt: t=400 primes=70 |U|=86 (0.2150 t) claimed=86 OK
+kak1600_s7.txt: t=1600 primes=239 |U|=400 (0.2500 t) claimed=400 OK
+kak6400_s8.txt: t=6400 primes=812 |U|=1637 (0.2558 t) claimed=1637 OK
+negative control (residue of p=23 shifted by 1):
+kak400_perturbed.txt: t=400 primes=70 |U|=94 (0.2350 t) claimed=86 MISMATCH

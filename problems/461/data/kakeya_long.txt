@@ -1,0 +1,3 @@
+# Summary lines from the first runs (2026-12-28). Residues were not saved and the t=400 line was lost; superseded by kak*_s*.txt, kakeya_rerun.log and kcheck.txt.
+t=1600 lo=40.0 primes=239 iters=656348160 best|U|=399 ratio=0.2494
+t=6400 lo=80.0 primes=812 iters=1167204352 best|U|=1646 ratio=0.2572

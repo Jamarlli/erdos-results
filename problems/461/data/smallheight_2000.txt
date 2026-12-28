@@ -1,0 +1,14 @@
+u~1.0: blocks=1 mean f/t=0.8770 min f=1754
+u~1.1: blocks=2 mean f/t=0.8045 min f=1576
+u~1.2: blocks=3 mean f/t=0.7405 min f=1443
+u~1.3: blocks=8 mean f/t=0.6789 min f=1309
+u~1.4: blocks=16 mean f/t=0.6172 min f=1182
+u~1.5: blocks=35 mean f/t=0.5662 min f=1094
+u~1.6: blocks=74 mean f/t=0.5327 min f=1038
+u~1.7: blocks=160 mean f/t=0.5259 min f=1038
+u~1.8: blocks=340 mean f/t=0.5438 min f=1048
+u~1.9: blocks=728 mean f/t=0.5744 min f=1100
+u~2.0: blocks=1557 mean f/t=0.6055 min f=1159
+u~2.1: blocks=3330 mean f/t=0.6270 min f=1207
+u~2.2: blocks=1746 mean f/t=0.6368 min f=1235
+t=2000 best f=1038 at n=272000 ratio=0.5190

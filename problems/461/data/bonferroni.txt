@@ -1,0 +1,6 @@
+t=400  primes in (sqrt t, t): 70  best initial segment L=7, k=1  |U| >= 57  (0.1425 t)   loglog t/log t = 0.2988
+t=1600  primes in (sqrt t, t): 239  best initial segment L=15, k=1  |U| >= 256  (0.1600 t)   loglog t/log t = 0.2709
+t=6400  primes in (sqrt t, t): 812  best initial segment L=27, k=1  |U| >= 873  (0.1364 t)   loglog t/log t = 0.2477
+t=100000  primes in (sqrt t, t): 9527  best initial segment L=101, k=1  |U| >= 12254  (0.1225 t)   loglog t/log t = 0.2122
+t=1000000  primes in (sqrt t, t): 78330  best initial segment L=300, k=1  |U| >= 112979  (0.1130 t)   loglog t/log t = 0.1901
+t=10000000  primes in (sqrt t, t): 664133  best initial segment L=899, k=1  |U| >= 1043939  (0.1044 t)   loglog t/log t = 0.1725

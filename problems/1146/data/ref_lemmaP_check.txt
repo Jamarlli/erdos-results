@@ -1,0 +1,2 @@
+max over t of (escapes - l(t)|E|) = 0 (must be <= 0)
+min of N h |E| - (beta(1-g)^2 N^2/2 - N) = 30.0 (must be >= 0)

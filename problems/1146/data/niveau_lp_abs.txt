@@ -1,0 +1,30 @@
+# V_N = min_mu max_{a in A, a<N} E_{r~mu} |sin(pi a r/N)|  (mu on r=1..N/2), via LP (code/niveau_lp.py SET abs N)
+# cert=[lower from dual nu, upper from primal mu], both recomputed from the weight matrix; they agree to 1e-5.
+# set       N       |A_N|  V_N
+pow2        64      6      0.34341
+pow2        256     8      0.26895
+pow2        1024    10     0.22103
+pow2        4096    12     0.18761
+pow2or3     64      9      0.50595
+pow2or3     256     13     0.42548
+pow2or3     1024    16     0.38476
+pow2or3     4096    19     0.35096
+pow2or3     16384   22     0.32271
+pow2or3     65536   26     0.28609
+pow2or3     131072  27     0.28240
+pow2or3     10007   22     0.36380   (N prime)
+pow2or3     30011   24     0.34021   (N prime)
+smooth23    64      16     0.52357
+smooth23    256     27     0.47484
+smooth23    1024    40     0.44022
+smooth23    4096    55     0.40702
+smooth23    16384   73     0.38575
+smooth23    65536   94     0.37038
+smooth23    131072  105    0.35828
+smooth23    10007   67     0.44281   (N prime)
+smooth23    30011   82     0.42098   (N prime)
+# pow2: V_N * log2(N) = 2.06, 2.15, 2.21, 2.25  (decay ~ 1/log N, matching the binary niveau set).
+# pow2or3 is NOT an essential component (Ruzsa 1987's (log x)^{1+c} lower bound; the Lean file Erdos37.lean
+# does not prove this, since its final theorem needs IsLacunary). Its V_N -> 0 would follow from the shell-bound
+# lemma of that (unbuilt) Lean file, yet at these N it decays only from 0.51 to 0.28.  smooth23 / pow2or3 ratio:
+# 1.03, 1.12, 1.14, 1.16, 1.20, 1.29, 1.27 at N = 4^3 .. 4^8, 2^17.  Inconclusive about the limit.

@@ -1,0 +1,2 @@
+SURVX 9 x=2
+CHECKDONE k=6 x=[1,100] X=[7,205] primes 3001..3533 pass=1 survivors=1

@@ -1,0 +1,4 @@
+k=10: a-variable D=256 degS=4 a0=20277 | X-variable D=8 degS=4 X0=40563 (X0-k+1)/2=20277.0
+k=14: a-variable D=2048 degS=6 a0=20606984 | X-variable D=16 degS=6 X0=41213980 (X0-k+1)/2=20606983.5
+k=18: a-variable D=65536 degS=8 a0=153119304152 | X-variable D=128 degS=8 X0=306238608320 (X0-k+1)/2=153119304151.5
+k=22: a-variable D=524288 degS=10 a0=452420485347121 | X-variable D=256 degS=10 X0=904840970694263 (X0-k+1)/2=452420485347121.0

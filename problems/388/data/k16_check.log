@@ -1,0 +1,7 @@
+  Q > 0 on [X1, oo): ok
+  Q' > 0 on [X1, oo): ok
+  F > 0 on [X1, oo): ok
+  sigma*S > 0 on [X1, oo): ok
+  mono > 0 on [X1, oo): ok
+k=16: certificate OK. D=1, X1=20017, sigma=-1, J=5, brackets=2, left-of-X1=2.
+k=16: no integer X >= 20017 has F(X) a square; remaining range is x <= 10000 (sieve).

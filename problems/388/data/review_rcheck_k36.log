@@ -1,0 +1,7 @@
+k=36: D=1, deg S=16, xmax=20000000000, X1=40000000037, sigma=-1, J=128838
+  condition Q > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition Q' > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition F > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition sigma*S > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition mono > 0 on [X1,oo): all Taylor coefficients at X1 positive
+k=36 part 0/1: OK, 128835 brackets, 2 left-of-X1, j = -1..-128837

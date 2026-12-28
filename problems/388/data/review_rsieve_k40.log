@@ -1,0 +1,4 @@
+rsieve k=40 x=[1,100000000000] primes 6007..6553 survivors=0
+rsieve k=40 x=[100000000001,200000000000] primes 6007..6553 survivors=0
+rsieve k=40 x=[200000000001,300000000000] primes 6007..6553 survivors=0
+rsieve k=40 x=[300000000001,400000000000] primes 6007..6553 survivors=0

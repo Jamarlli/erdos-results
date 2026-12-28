@@ -1,0 +1,8 @@
+DONE k=40 xlo=1 xhi=50000000000 primes=401..757 stageA_pass=2690526 survivors=0
+DONE k=40 xlo=50000000001 xhi=100000000000 primes=401..757 stageA_pass=2689497 survivors=0
+DONE k=40 xlo=100000000001 xhi=150000000000 primes=401..757 stageA_pass=2693612 survivors=0
+DONE k=40 xlo=150000000001 xhi=200000000000 primes=401..757 stageA_pass=2688693 survivors=0
+DONE k=40 xlo=200000000001 xhi=250000000000 primes=401..757 stageA_pass=2694755 survivors=0
+DONE k=40 xlo=250000000001 xhi=300000000000 primes=401..757 stageA_pass=2688355 survivors=0
+DONE k=40 xlo=300000000001 xhi=350000000000 primes=401..757 stageA_pass=2689971 survivors=0
+DONE k=40 xlo=350000000001 xhi=400000000000 primes=401..757 stageA_pass=2690705 survivors=0

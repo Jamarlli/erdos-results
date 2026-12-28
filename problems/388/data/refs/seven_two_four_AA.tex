@@ -1,0 +1,1109 @@
+% Acta Arithmetica. Typeset with pdfLaTeX, using the standard AMS class.
+\documentclass[12pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,microtype}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Products of seven consecutive integers equal to products of two or four consecutive integers},
+  pdfauthor={Ákos Pintér},
+  pdfsubject={Integral points on a genus-three curve},
+  pdfkeywords={consecutive integers, hyperelliptic curves, integral points, Mordell-Weil sieve},
+  bookmarksnumbered=true
+}
+\textheight=23.45cm
+\textwidth=13.5cm
+\hoffset=-1cm
+\parindent=16pt
+\raggedbottom
+% Run-in references in the same 12-point type as the article.
+\renewcommand{\bibliofont}{\fontsize{12}{17}\selectfont}
+\newcommand{\doi}[1]{\unskip~\mbox{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}}
+\urlstyle{same}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\hh}{\widehat h}
+
+\title[Equal products of consecutive integers]{Products of seven consecutive integers equal to products of two or four consecutive integers}
+\author[\'A. Pint\'er]{\'Akos Pint\'er}
+\address{Institute of Mathematics, University of Debrecen, Debrecen, Hungary}
+\email{\href{mailto:apinter@science.unideb.hu}{apinter@science.unideb.hu}}
+\renewcommand{\urladdrname}{\textit{ORCID}}
+\urladdr{\href{https://orcid.org/0000-0002-4586-182X}{0000-0002-4586-182X}}
+\subjclass[2020]{Primary 11D41, Secondary 11G30, 11Y50}
+\keywords{Products of consecutive integers, hyperelliptic curves, integral points,
+Abelian logarithms, Mordell--Weil sieve}
+\date{}
+
+\begin{document}
+\baselineskip=17pt
+
+\begin{abstract}
+\normalsize\baselineskip=17pt
+MacLeod and Barrodale conjectured that a product of two consecutive
+positive integers cannot be a product of four or more consecutive
+positive integers. We prove their conjecture for seven factors.
+For products of seven and four consecutive positive integers, we
+prove that the two pairs of initial factors recorded by MacLeod
+and Barrodale, $(1,7)$ and $(8,63)$, are the only solutions. We determine all affine
+integral points on the two associated genus-three curves. Both
+Jacobians have rank seven. In each case three real Abelian
+logarithms reduce the search to coefficient vectors of Euclidean norm at most $21$. The same divisor identity accounts for the
+two nonintegral points left by each sieve.
+\end{abstract}
+\maketitle
+\baselineskip=17pt
+
+\section{Introduction}
+
+In the last table of their paper on equal products of consecutive
+integers, MacLeod and Barrodale \cite[p.~259]{mb} recorded the
+identities
+\begin{align*}
+ 1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7&=7\cdot8\cdot9\cdot10,\\
+ 8\cdot9\cdot10\cdot11\cdot12\cdot13\cdot14&=63\cdot64\cdot65\cdot66.
+\end{align*}
+Immediately after the table they conjectured that a product of
+two consecutive positive integers is never a product of four or
+more consecutive positive integers. We settle the case of seven
+factors and prove that the two identities above exhaust the
+possibilities for seven and four factors.
+
+Write $P_k(x)=\prod_{j=0}^{k-1}(x+j)$.
+\begin{theorem}\label{thm:products}
+For $x,y$ positive integers the equation $P_7(x)=P_2(y)$ has
+no solution. The equation $P_7(x)=P_4(y)$ has precisely the two
+solutions $(x,y)=(1,7)$ and $(8,63)$.
+\end{theorem}
+
+Mordell \cite{mordell}, Boyd and Kisilevsky \cite{bk}, and Hajdu and
+Pint\'er \cite[Theorem~1(a)]{hp} solved the cases $(3,2)$, $(4,3)$
+and $(6,4)$, respectively. Saradha, Shorey and Tijdeman
+\cite[Theorem~1]{sst} gave effective bounds for equal products
+along arithmetic progressions when one length is two or four,
+the other is odd, and the lengths and common differences are fixed.
+See also Hajdu and Tijdeman \cite[Section~2.3]{ht}.
+For five factors, \cite{five} gives no positive solution against
+two factors and only $(1,2)$ against four.
+
+The earlier preprint \cite{seven} treated the second equation of
+Theorem~\ref{thm:products}. The present paper incorporates that
+result and gives a common proof for the two equations. The
+additional case requires a different seventh generator and a
+different local height estimate at $2$.
+
+Put $t=x+3$ and
+\[
+ R(T)=T(T^2-1)(T^2-4)(T^2-9),\qquad f_c(T)=1+cR(T).
+\]
+Since $4P_2(y)+1=(2y+1)^2$ and $P_4(y)+1=(y^2+3y+1)^2$, we
+are led to the curves
+\begin{equation}\label{eq:curves}
+ C_c:\quad z^2=f_c(t),\qquad
+ \begin{cases}
+ c=4,\ z=2y+1 &\text{for two factors},\\
+ c=1,\ z=y^2+3y+1 &\text{for four factors}.
+ \end{cases}
+\end{equation}
+The subscript on $C_c$ denotes the multiplier of $R$.
+For $c=1$ the additional condition on $z$ is that $4z+5$ be a
+square. We prove the following stronger result.
+
+\begin{theorem}\label{thm:curve}
+Let $\mathcal T=\{(j,\pm1):j\in\Z,\ -3\le j\le3\}$.
+The complete sets of affine integral points are
+\[
+ \begin{aligned}
+ C_4(\Z)&=\mathcal T,\\
+ C_1(\Z)&=\mathcal T\cup\{(4,\pm71),(11,\pm4159)\}.
+ \end{aligned}
+\]
+\end{theorem}
+
+Each $f_c$ has one root within $1/8$ of each of the integers
+$-3,\ldots,3$, by its signs at the ends of these intervals.
+The smooth projective model has genus three and one point
+$\infty$ at infinity. Let $J_c$ be its Jacobian and write
+$D(t,z)=[(t,z)-\infty]$. We suppress $c$ in $J_c$ and $f_c$
+when working on either curve separately. All logarithms are
+natural unless a base is specified.
+
+For both curves the rank of $J(\Q)$ is seven. We first exhibit a
+basis and bound the height pairing from below. The effective
+estimate of Bugeaud, Mignotte, Siksek, Stoll and Tengely
+\cite[Theorem~9.2]{bmsst} then bounds the coefficients of $D(t,z)$.
+As in the genus-two calculations of Gallegos-Ruiz \cite{gr},
+integration from infinity leads to simultaneous approximations.
+Here there are three linear forms in seven integers. Three lattice
+reductions give the same coefficient bound on both curves.
+We finish by a Mordell--Weil sieve and identify every surviving
+class by a principal divisor.
+
+\section{The rank and the descent images}\label{sec:rank}
+On either curve put $G_i=D(i-4,1)$ for $1\le i\le6$. For the
+seventh class take
+\[
+ G_7=\begin{cases}
+ [(1+\mathrm i,11+20\mathrm i)+(1-\mathrm i,11-20\mathrm i)-2\infty]
+    & (c=4),\\
+ D(4,71)& (c=1).
+ \end{cases}
+\]
+Here $\mathrm i^2=-1$. For $c=4$ the class $G_7$ has Mumford
+pair $(T^2-2T+2,20T-9)$.
+\begin{proposition}\label{prop:rank}
+For $c=4,1$ the group $J_c(\Q)$ is torsion-free of rank seven.
+The subgroup $\Gamma=\sum_{i=1}^7\Z G_i$ has odd finite index.
+\end{proposition}
+\begin{proof}
+Write $\theta$ for a root of $f_c$ and $K=\Q(\theta)$.
+We use the monic integral model
+\[
+ X=ct,\qquad Y=c^3z,\qquad Y^2=F_c(X)=c^6 f_c(X/c).
+\]
+Put $\alpha=c\theta$. The polynomial $f_1$ is irreducible
+modulo $2$. The Newton polygon of $f_4$ at $2$ has one side of
+slope $2/7$, so $f_4$ is irreducible over $\Q_2$.
+Put
+\[
+ d_4=826603\cdot3066507802331,\qquad
+ d_1=17\cdot3457\cdot15601\cdot669577 .
+\]
+Both products are squarefree. The relevant field data are
+\[
+\begin{array}{c|cccr}
+ c&\operatorname{disc}(F_c)&D_K&(e_2,f_2)&\operatorname{Cl}(K)\\ \hline
+ 4&2^{72}d_4&2^6d_4&(7,1)&\Z/732\Z\\
+ 1&d_1&d_1&(1,7)&\Z/12\Z\times\Z/2\Z
+\end{array}
+\]
+There is a single prime above $2$ in either field. For the class
+groups we used PARI/GP 2.17.2 with $B=\texttt{bnfinit}(P,1)$.
+For $c=1$ take $P=f_1$. For $c=4$ the smaller defining polynomial
+of $2\theta$ is
+\[
+ P(T)=T^7-56T^5+784T^3-2304T+32.
+\]
+In each case \texttt{bnfcertify}$(B)$ returned $1$. Thus neither
+calculation depends on the generalized Riemann hypothesis.
+
+By \cite[Lemma~4.1 and Proposition~4.6]{descent}, the
+$X-\alpha$ map embeds $J(\Q)/2J(\Q)$ into the square classes
+in $K$ with square norm and even valuations at the primes above
+every odd prime. Indeed, the odd part of $\operatorname{disc}(F_c)$
+is squarefree. The norm condition gives even valuation at the
+unique dyadic prime as its residue degree is odd.
+
+Let $V$ be the space of square classes with all finite valuations
+even. Sending $[a]$ to the ideal class of $\mathcal A$, where
+$(a)=\mathcal A^2$, gives an exact sequence
+\[
+ 1\longrightarrow\mathcal O_K^\times/\mathcal O_K^{\times2}
+ \longrightarrow V\longrightarrow\operatorname{Cl}(K)[2]
+ \longrightarrow 1.
+\]
+The unit term has dimension seven since $K$ is totally real.
+The norm of a representative of a class in $V$ is a square up to
+sign, and $N_{K/\Q}(-1)=-1$. Imposing square norm leaves
+dimension seven for $c=4$ and eight for $c=1$.
+
+For $c=1$ one more condition comes from the real place. Order
+the roots as $\theta_1<\cdots<\theta_7$. Every descent image has
+equal signs at $\theta_2$ and $\theta_3$. Indeed, take a rational
+divisor representing the given class, possible since $\infty$ is
+rational. Any contribution from the finite branch points is a
+multiple of their full orbit and may be removed using the divisor
+of $z$. No real point has abscissa in $(\theta_2,\theta_3)$, where
+$f_1<0$, and conjugate nonreal points contribute positive factors.
+The sign condition is independent of the preceding ones. In fact,
+for $H(T)=T^3-T^2-4T+3$ we have
+\[
+ N_{K/\Q}(H(\theta))=47^2,\qquad
+ (H(\theta))=(47,\theta-17)^2 .
+\]
+The latter equality follows from the norm and
+$\gcd(f_1,H)=T-17$ modulo $47$. But
+$\theta_2\in(-2,-199/100)$, $\theta_3\in(-3/2,-1)$, and
+$H(\theta_2)<0<H(\theta_3)$. This proves the upper bound seven
+in both cases.
+
+For the lower bound the first six descent images are represented
+by $j-\theta$, $-3\le j\le2$. The last is represented by
+$\theta^2-2\theta+2$ for $c=4$ and $4-\theta$ for $c=1$.
+Scaling by $c$ in the monic model does not affect square classes.
+At each of the following pairs $(p,r)$ reduce $\theta$ to the
+simple root $r$ of $f_c$ modulo $p$.
+\[
+\begin{array}{c|l}
+ c&(p,r)\\ \hline
+ 4&(17,12),(19,15),(37,9),(43,24),(47,25),(53,13),(53,48)\\
+ 1&(13,6),(23,15),(23,18),(29,10),(37,14),(37,27),(41,14)
+\end{array}
+\]
+All representatives are units. Recording squares as zero and
+nonsquares as one gives two matrices of rank seven over $\F_2$.
+For either curve the group orders at the good primes $3$ and $7$
+are $86$ and $911$, respectively. Since $\gcd(3\cdot86,7\cdot911)=1$,
+injectivity of reduction on prime-to-characteristic torsion excludes
+all rational torsion. This proves the proposition.
+\end{proof}
+
+\section{Heights and saturation}\label{sec:height}
+
+Use the original models $z^2=f_c(t)$ throughout this section.
+For $P\in J(\Q)$ let $\xi=(\xi_1,\ldots,\xi_8)$ be primitive
+integral Kummer coordinates in the normalization of \cite{stoll}.
+Write $H_K(P)=\|\xi\|_\infty$, $h_K=\log H_K$ and
+$\hh(P)=\lim_{k\to\infty}4^{-k}h_K(2^k P)$. This is the canonical
+height for $2\Theta$.
+
+\begin{lemma}\label{lem:local}
+For every $P\in J_c(\Q)$ we have
+\begin{equation}\label{eq:compare}
+ h_K(P)-a_c<\hh(P)<h_K(P)+b_c,
+ \quad
+ \begin{array}{c|rrr}
+ c&a_c&b_c&M_c\\ \hline
+ 4&5&13&32\\
+ 1&2.54&10&4
+ \end{array}
+\end{equation}
+More precisely, for $1\le j\le8$,
+\begin{equation}\label{eq:coordinates}
+ |\xi_j|\le M_c\exp(\hh(P))\,3.16^{1/4^9}\,u_{c,j},
+\end{equation}
+where the entries of $10^5 u_c$ are
+\[
+\begin{array}{c|rrrrrrrr}
+ c=4&282&2460&5950&6760&13130&14750&35660&315100\\
+ c=1&4520&9870&23860&27080&52750&59250&143000&315960 .
+\end{array}
+\]
+\end{lemma}
+
+\begin{proof}
+Use Stoll's quartic duplication map $\delta$ and put
+\[
+ \varepsilon_v(P)=\log\|\delta(\xi)\|_v-4\log\|\xi\|_v,\qquad
+ \mu_v(P)=\sum_{k\ge0}4^{-k-1}\varepsilon_v(2^kP),
+\]
+where the norms are maximum norms. Then
+$\hh=h_K+\sum_v\mu_v$ by telescoping.
+
+\smallskip\noindent
+\emph{Finite places.}
+The discriminant of the binary octic $Z^8 f_c(X/Z)$ is
+$2^{16}d_4$ for $c=4$ and $d_1$ for $c=1$. At an odd prime the
+root at infinity is simple and the discriminant valuation is at
+most one. Hence $\mu_p=0$ by \cite[Lemmas 10.1 and 10.7]{stoll}.
+For $c=1$ the first of these lemmas also gives
+$-2\log2\le\mu_2\le0$.
+
+Let $\theta_1<\cdots<\theta_7$ be the roots of $f$. Index the
+35 nonzero even two-torsion points by triples $a\subset\{1,\ldots,7\}$,
+using the partition with first part $a\cup\{\infty\}$.
+For the binary quartics $Z\prod_{i\in a}(X-\theta_i Z)$ and
+$c\prod_{i\notin a}(X-\theta_i Z)$ the resultant is
+\[
+ r_a=c^4\prod_{i\in a,\ j\notin a}(\theta_i-\theta_j).
+\]
+For $c=4$ choose $q$ with $q^7=4$. The polynomial $f_4(X/q)$
+is integral at $2$ with separable reduction $X^7+1$. Thus each
+difference of distinct roots of $f_4$ has valuation $-2/7$,
+where $v_2(2)=1$. This gives $v_2(r_a)=8-24/7=32/7$.
+As in \cite[Example 10.2]{stoll}, Lemma~10.1 of that paper gives
+$\varepsilon_2\ge -(6+64/7)\log2$. Since $\varepsilon_2$ is an
+integral multiple of $\log 2$, we have $-5\log2\le\mu_2\le0$.
+In both cases $-\mu_2\le\log M_c$.
+
+\smallskip\noindent
+\emph{Real place.}
+We give details of both inequalities to specify the constants
+independently of any floating-point height algorithm.
+For a reduced Mumford pair $(A(T),B(T))$ with $\deg A=3$, $A$ monic,
+write $D_0(T)=(B(T)^2-f(T))/A(T)$ and use subscripts for coefficients
+in ascending order, with missing coefficients zero. Put
+$\eta_{ij}=2B_i B_j-A_i (D_0)_j-A_j (D_0)_i$. The coordinates in
+\cite[\S2]{stoll} are
+\[
+ \begin{aligned}
+ (\xi_1,\ldots,\xi_7)&=(1,\eta_{24},\eta_{14},\eta_{04},
+              \eta_{04}+\eta_{13},\eta_{03},\eta_{02}),\\
+ \xi_8&=\xi_2\xi_7-\xi_3\xi_6+\xi_4\xi_5 .
+ \end{aligned}
+\]
+Here the coordinates are normalized by $\xi_1=1$ before clearing
+denominators. With $A(T)=\prod_{i\in a}(T-\theta_i)$ and $B(T)=0$
+this gives the vector $\tau_a$ of the corresponding torsion point.
+
+Let $S$ be the antidiagonal matrix with entries
+$(1,-1,1,-1,-1,1,-1,1)$. Write $y_a$ for Stoll's quadrics
+normalized by $y_a(e_8)=1$, where $e_8$ represents the origin.
+By \cite[\S\S5--7, in particular Lemma 6.4 and Theorem 7.3]{stoll},
+\begin{equation}\label{eq:interp}
+ y_a(\tau_b)=r_b C_{ba},\qquad C_{ba}=(-1)^{1+|a\cap b|},\qquad
+ y_a(\xi)^2=\tau_a^{\mathsf T} S\delta(\xi).
+\end{equation}
+Indeed, for the translation matrices $M_a$ one has
+$\tau_b=M_be_8$, $M_b^{\mathsf T}SM_b=r_b S$,
+$M_aM_b=C_{ba}M_bM_a$ and $y_a(\xi)=\xi^{\mathsf T}SM_a\xi$.
+The sign counts the common branch points, including infinity.
+
+The space of quadratic forms restricted to the Kummer variety has
+dimension 35, the only relation being
+$\xi_1\xi_8-\xi_2\xi_7+\xi_3\xi_6-\xi_4\xi_5=0$.
+The matrix $C$ is invertible by rational elimination. Thus the
+$y_a$ form a basis, and evaluation at the $\tau_b$ gives
+\[
+ \xi_j^2=\sum_a V_{aj}y_a(\xi),\qquad
+ V_{\cdot j}=C^{-1}(\tau_{b,j}^2/r_b)_b.
+\]
+Set $b_{0,j}=1$ and iterate
+\[
+ b_{k+1,j}=\left(\sum_a |V_{aj}|
+   \left(\sum_{i=1}^8|\tau_{a,i}|\,b_{k,9-i}\right)^{1/2}\right)^{1/2}.
+\]
+It follows from \eqref{eq:interp} that
+$|\xi_j|\le b_{k,j}\|\delta^k(\xi)\|_\infty^{1/4^k}$.
+Nine iterations give $b_{9,j}<u_{c,j}$ in both cases.
+By \cite[Lemma 10.5]{stoll},
+\[
+ -\mu_\infty(P)\le\frac{4^9}{4^9-1}\log\|b_9\|_\infty<\log 3.16 .
+\]
+This proves the lower inequality in \eqref{eq:compare} since
+$\log(3.16M_c)<a_c$. For primitive integral $\xi$, telescoping gives
+\[
+ 4^{-9}\log\|\delta^9(\xi)\|_\infty
+ =\hh(P)-\sum_{p<\infty}\mu_p(P)-4^{-9}\mu_\infty(2^9P).
+\]
+This proves \eqref{eq:coordinates}.
+
+For the other direction, omit the monomial $\xi_1\xi_8$ and
+interpolate the $y_a$ in the remaining 35 quadratic monomials
+using \eqref{eq:interp}. The maximum sum of absolute coefficients
+is bounded by $B_4=35\,500\,000$ and $B_1=269\,000$, respectively.
+In lexicographic order on the triples, take rows $1,2,3,4,6,7,10,16$
+of the matrix with rows $\tau_a^{\mathsf T}$. In both cases the
+inverse of this square submatrix has maximum absolute row sum less
+than $29$. Multiplication by $S$ preserves the maximum norm, so
+\[
+ \|\delta(\xi)\|_\infty\le 29 B_c^2\,\|\xi\|_\infty^4.
+\]
+To check these bounds and the nine iterations, we isolate each root
+by sign changes and bisection and round outwards on a grid of mesh
+$10^{-55}$ after every arithmetic operation. Every interval used
+as a divisor excludes zero. Summing the geometric series gives
+$\mu_\infty\le\frac13\log(29B_c^2)<b_c$.
+\end{proof}
+
+\begin{lemma}\label{lem:min}
+For $P\in J_c(\Q)$ nonzero we have $\hh(P)>\lambda_c$, where
+$\lambda_4=17/10$ and $\lambda_1=13/10$.
+\end{lemma}
+\begin{proof}
+Suppose $\hh(P)\le\lambda_c$. The factor multiplying $u_{c,j}$ in
+\eqref{eq:coordinates} is less than $176$ for $c=4$ and less than
+$15$ for $c=1$. Thus $\xi_1=0$ and $P$ lies on $\Theta$.
+The reduced degree is one or two, and
+\[
+\begin{array}{c|rrr}
+ c&|\xi_2|&|\xi_5|&|\xi_7|\\ \hline
+ 4&\le4&\le23&\le62\\
+ 1&\le1&\le7&\le21
+\end{array}
+\]
+In degree one the coordinates of $D(t,z)$ are
+\begin{equation}\label{eq:single}
+ (0:0:0:0:1:-t:t^2:-ct^3).
+\end{equation}
+Indeed, divide the two-point formula in \cite[\S2]{stoll} by
+the square of the second abscissa and let that point tend to
+infinity. If $t=m/n$ is in lowest terms with $n>0$, then
+$n^2\mid\xi_5$ and $m^2\le|\xi_7|$.
+
+In degree two write the first Mumford polynomial as $T^2+bT+d$.
+The coordinates $\xi_2,\ldots,\xi_7$ are proportional to
+$(1,b,d,b^2-d,bd,d^2)$, with $\xi_2\ne0$. Thus $\xi_2 b^2$
+and $\xi_2 d^2$ are integers. The squares of the reduced
+denominators divide $|\xi_2|$. Also
+$d^2\le|\xi_7|$ and $b^2\le|\xi_5|+|d|$. Hence the following
+ranges suffice.
+\[
+ \begin{array}{c|cc|ccc}
+ c&|m|&n&(b,d)&|b|&|d|\\ \hline
+ 4&\le8&\le4&(\tfrac12\Z)^2&\le6&\le8\\
+ 1&\le4&\le2&\Z^2&\le4&\le4
+ \end{array}
+\]
+To find the second polynomial $uT+v$, let $rT+s$ be the
+remainder of $f$ modulo $T^2+bT+d$. For $u=0$ we need $r=0$
+and $v^2=s$. Otherwise $w=u^2$ satisfies
+\[
+ (b^2-4d)w^2+(2br-4s)w+r^2=0,\qquad v=(r+bw)/(2u).
+\]
+This also treats a repeated root of the support polynomial,
+since the equation in $w$ then has degree at most one.
+It cannot vanish identically, as $f$ is irreducible.
+
+The following table gives the numbers of reduced Mumford pairs,
+including both signs, and the respective minima of
+$\lfloor\log_2 H_K(16P)\rfloor$.
+\[
+ \begin{array}{c|rr|rr}
+ &\multicolumn{2}{c|}{\text{Degree one}}&
+  \multicolumn{2}{c}{\text{Degree two}}\\
+ c&\text{Pairs}&\text{Minimum}&\text{Pairs}&\text{Minimum}\\ \hline
+ 4&14&666&92&1180\\
+ 1&16&495&82&831
+ \end{array}
+\]
+Each $16P$ has reduced degree three. Its height is computed by
+Cantor addition and the coordinate formula in Lemma~\ref{lem:local}.
+Hence
+\[
+ \hh(P)>\frac{666\log2-5}{256}>\frac{17}{10},\qquad
+ \hh(P)>\frac{495\log2-2.54}{256}>\frac{13}{10},
+\]
+for $c=4$ and $c=1$, respectively, a contradiction.
+\end{proof}
+
+\begin{proposition}\label{prop:basis}
+The classes $G_1,\ldots,G_7$ form a basis of $J(\Q)$. For every
+integral point $(t,z)$ with $t\ge 4$, the unique vector
+$n\in\Z^7$ with $D(t,z)=\sum n_i G_i$ satisfies
+\begin{equation}\label{eq:norm}
+ \frac7{20}\|n\|_2^2\le\hh(D(t,z))<3\log t+15 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $H$ be the Gram matrix for the height on the given generators,
+so $\hh(\sum n_iG_i)=n^{\mathsf T}Hn$. For $P=G_i$ and
+$P=G_i+G_j$ with $i<j$, compute $k=\lfloor\log_2 H_K(32P)\rfloor$.
+By \eqref{eq:compare} we have
+\[
+ \frac{0.693147k-a_c}{1024}<\hh(P)<
+ \frac{0.693148(k+1)+b_c}{1024}.
+\]
+Polarize these intervals using
+$2H_{ij}=\hh(G_i+G_j)-\hh(G_i)-\hh(G_j)$. Let $M$ be the matrix
+of midpoints and $e$ the largest row sum of the radii. The
+successive leading principal minors of $M-(e+7/20)I$, multiplied
+by $1000$ and rounded down, are
+\[
+\begin{array}{c|rrrrrrr}
+ c=4&2855&5586&8163&9683&9587&2657&3793\\
+ c=1&2360&3587&3612&2853&1739&39&59
+\end{array}
+\]
+Here $e=93500273/1024000000$ and $264773479/4096000000$,
+respectively. Since $H-M$ is symmetric with operator norm at
+most $e$, we obtain
+\[
+ H\succeq(7/20)I,\qquad
+ \det H\le\det(M+eI)<\begin{cases}262&(c=4),\\41&(c=1).\end{cases}
+\]
+Let $I_\Gamma=[J(\Q):\Gamma]$. The determinant of the full
+height lattice is $\det H/I_\Gamma^2$. The classical value
+$\gamma_7^7=64$ of the Hermite constant and Lemma~\ref{lem:min}
+give
+\[
+ I_\Gamma^2<64\det H/\lambda_c^7<21^2.
+\]
+The index is odd by Proposition~\ref{prop:rank}.
+
+For each odd prime $\ell\le19$ use the following seven good
+reduction primes for each curve.
+\[
+\setlength{\arraycolsep}{3pt}\begin{array}{@{}r|l|l@{}}
+ \ell&c=4&c=1\\ \hline
+ 3&71,89,107,131,263,269,331&41,47,67,97,103,109,157\\
+ 5&79,103,149,157,191,233,263&41,59,331,353,467,641,733\\
+ 7&67,89,103,131,139,263,419&83,127,251,353,401,593,751\\
+11&233,307,383,641,673,709,727&229,347,353,401,421,443,457\\
+13&107,191,227,271,421,439,509&101,103,149,223,307,347,421\\
+17&157,467,883,991,1181,1259,1409&443,653,1097,1471,1559,2017,2027\\
+19&37,151,173,683,787,983,991&67,751,1471,1597,1933,2383,2447
+\end{array}
+\]
+For each listed $p$ some $\overline G_i$ has order $m$ divisible
+by $\ell$, with $(1+\sqrt p)^6<2m$. To verify the order it suffices
+to test $m\overline G_i=0$ and $(m/q)\overline G_i\ne0$ for every
+prime $q\mid m$. By the Weil bound, $J(\F_p)$ is cyclic of order
+$m$. Expressing each $(m/\ell)\overline G_j$ as a multiple of
+$(m/\ell)\overline G_i$ gives a row over $\F_\ell$.
+For each $\ell$ the seven rows have rank seven. If
+$\sum n_jG_j\in\ell J(\Q)$, reduction and multiplication by
+$m/\ell$ therefore give $n_j\equiv0\pmod\ell$ for all $j$.
+This excludes every possible prime divisor of $I_\Gamma$.
+
+Finally \eqref{eq:single} gives $h_K(D(t,z))=\log(ct^3)$ for
+integral $t\ge4$. Since $\log c+b_c<15$, we obtain
+\eqref{eq:norm}.
+\end{proof}
+
+\section{An absolute bound for the abscissa}\label{sec:baker}
+\begin{proposition}\label{prop:baker}
+For $c=1$ and $c=4$, every integral point $(t,z)$ with $t\ge4$
+satisfies $\log t<10^{2391}$.
+\end{proposition}
+\begin{proof}
+Put $X=ct$ and $Y=c^3z$. We apply \cite[Theorem~9.2]{bmsst}
+to the monic model $Y^2=F_c(X)$ of Section~\ref{sec:rank}.
+Write $\alpha=c\theta$ for a root of $F_c$ and $K=\mathbb Q(\alpha)$.
+The signs of $F_c$ at $cj\pm c/4$ are opposite for each integer
+$-3\le j\le3$. Thus all roots are real, of absolute value less
+than $13$, and smaller than $X$. In particular $h(\alpha)<3$,
+where $h$ denotes the absolute logarithmic Weil height.
+
+Since the seven classes above span the Jacobian modulo doubling,
+we have $X-\alpha=\kappa\xi^2$ for some $\xi\in K^\times$,
+where $\kappa$ is a product of a subset of the six elements
+$cj-\alpha$ for $-3\le j\le2$ and the element
+\[
+ \begin{cases}
+ 4-\alpha & (c=1),\\
+ \alpha^2-8\alpha+32 & (c=4).
+ \end{cases}
+\]
+Indeed the last factor comes from $(4,71)$ in the first case
+and from the pair with $t=1\pm\mathrm i$ in the second. Scaling the
+linear and quadratic representatives by $c$ and $c^2$ preserves
+their square classes. Every conjugate of each linear factor has
+absolute value less than $32$, and the corresponding bound for the
+quadratic factor is $32^2$. Since $X$ exceeds all roots, the equality
+$X-\alpha=\kappa\xi^2$ gives total positivity. Thus $\kappa$ is an
+algebraic integer with $h(\kappa)\le8\log32<28$.
+
+By the discriminants in Section~\ref{sec:rank}, at each odd
+ramified prime the order $\mathbb Z[\alpha]$ is maximal and the
+field discriminant has exponent one. Inertia acts on the roots
+by a transposition, since the prime is tame and there is a single
+ramified prime of index two and residue degree one. The Galois
+group is transitive of prime degree, hence primitive. The graph
+whose edges are the conjugates of the transposition is therefore
+connected, so the group is $S_7$. At $2$ the field $K$ is
+unramified for $c=1$. For $c=4$ the Newton polygon of $F_4$ at $2$
+has the single slope $-12/7$, so $2$ is totally and tamely
+ramified and inertia acts by a $7$-cycle.
+
+For distinct roots put $E_{ij}=\mathbb Q(\alpha_i,\alpha_j)$.
+Its $42$ embeddings correspond to ordered pairs of distinct roots.
+At a tame prime the discriminant exponent is the degree minus
+the number of inertia orbits on embeddings, by the formula
+$\sum_{\mathcal P} f_{\mathcal P}(e_{\mathcal P}-1)$.
+A transposition fixes $20$ pairs and exchanges the remaining $22$
+in pairs. A $7$-cycle has six orbits. Thus
+\[
+ |D_{E_{ij}}|=
+ \begin{cases}
+ d_1^{11} & (c=1),\\
+ 2^{36}d_4^{11} & (c=4).
+ \end{cases}
+\]
+
+The ideal $(X-\alpha)$ is a square in $K$. Indeed, at any prime $p$
+dividing its norm $Y^2$ where $\mathbb Z[\alpha]$ is maximal,
+only the degree-one prime $(p,\alpha-X)$ can occur. In the
+remaining case $p=2$, $c=4$, there is again just one prime,
+of residue degree one. Hence all valuations are even.
+Writing $\kappa_i$ for the image of $\kappa$ under
+$\alpha\mapsto\alpha_i$, we have
+\[
+ K_{ij}=E_{ij}(\sqrt{\kappa_i\kappa_j})
+       =E_{ij}\bigl(\sqrt{(X-\alpha_i)(X-\alpha_j)}\bigr).
+\]
+The last radicand has even valuation at every finite prime of
+$E_{ij}$, so locally we may replace it by a unit modulo squares.
+The relative discriminant therefore divides $(4)$, by the
+discriminant of $T^2-u$ for a local unit $u$. In particular
+\[
+ |D_{K_{ij}}|\le B=4^{42}(2^{36}d_4^{11})^2.
+\]
+These fields are totally real and have degree $d=42$ or $84$.
+The compositum $L=K_{12}K_{13}$ is totally real of degree
+$210$, $420$ or $840$.
+
+Landau's regulator bound \cite[Lemma~5.1]{bmsst} at $s=6/5$ gives
+\[
+ R_{K_{ij}}^5<2^{5(1-d)} B^3\,3^{-d}
+       (6/5)^{5(d+1)}5^{5(d-1)}.
+\]
+Here we used $\Gamma(3/5)\le\pi^{2/5}$ by logarithmic convexity
+and $\pi>3$. We can therefore take $R=10^{303}$ for both degrees.
+In the notation of \cite[Theorem~9.2]{bmsst}, the maximum unit
+rank is $r\le83$ and
+$\log N\le84(h(\kappa)+2h(\alpha)+\log 2)<3000$.
+Using \cite[Lemmas~4.2, 6.1--6.3 and 7.1--7.2]{bmsst} gives
+\[
+\begin{gathered}
+ c_1^*<10^{65},\qquad c_4^*<10^{233},\qquad c_5^*<10^{327},\\
+ \partial_{L/L}<530000,\quad \partial_{L/K_{ij}}<28500,\quad
+ C(L,2r+1)<10^{273}.
+\end{gathered}
+\]
+Consequently $H^*<10^{631}$, $A_1^*<10^{2386}$ and
+$A_2^*<550\cdot10^{2386}$. Since $\log(4\cdot10^{2386})<5500$,
+\cite[Theorem~9.2]{bmsst} yields
+\[
+ \log t\le\log X<8(5500+550)10^{2386}+10^{631}
+                  +20+13\cdot28+19\cdot3<10^{2391}.
+\]
+\end{proof}
+
+\section{Real periods and the coefficient bound}\label{sec:real}
+
+Combining Proposition~\ref{prop:baker} with \eqref{eq:norm} gives
+$\|n\|_2<10^{1250}$. Our aim is the following common bound.
+
+\begin{proposition}\label{prop:ball}
+On either curve, if $(t,z)$ is integral and $t\ge12$, the vector
+of $D(t,z)$ in the basis of Proposition~\ref{prop:basis} satisfies
+$\|n\|_2<21$.
+\end{proposition}
+
+\subsection{The real periods}
+Put $\omega=(1,u,u^2)^{\mathsf T}\,du/z$ and order the seven real
+roots of $f$. Each bounded interval on which $f>0$ gives a real
+oval. Take the three columns of $\Omega$ to be the integrals of
+$\omega$ around these ovals, going from left to right on the
+positive sheet and returning on the negative sheet.
+
+These columns generate the full lattice of real periods. Indeed,
+the six lifts of the intervals between successive finite roots,
+traversed on both sheets, have alternating intersection matrix with
+neighbouring entries $\pm1$ and all other entries zero. Its
+determinant is one, so these cycles form an integral homology
+basis. The other three periods are purely imaginary, and their
+imaginary parts are linearly independent. Up to orientation,
+these parts are integrals of $(1,u,u^2)^{\mathsf T}$ with respect
+to positive measures on three disjoint intervals in increasing
+order. Multilinearity expresses the determinant as the integral
+of the positive product
+$(u_2-u_1)(u_3-u_1)(u_3-u_2)$.
+
+Let $L_i$ be a real logarithm of $2G_i$. For $1\le i\le6$, put
+$j=i-4$ and integrate twice from the nearest branch point to
+$(j,1)$ on the positive sheet. This gives $L_i$ because the class
+of the branch point relative to infinity has order two.
+For $G_7$ the two curves
+require different paths. On $C_1$ take
+$L_7=-2\int_4^\infty\omega$ on the positive sheet. On $C_4$ put
+\[
+ V=\int_1^{1+\mathrm i}\omega,\qquad
+ L_7=2L_5+4\operatorname{Re} V .
+\]
+The path is the vertical segment starting at $(1,1)$. For
+$0<v\le1$,
+\[
+ \operatorname{Im} f(1+\mathrm i v)
+   =4v(48+56v^2+7v^4-v^6)>0.
+\]
+Consequently the lift ends at $(1+\mathrm i,11+20\mathrm i)$.
+Adding the conjugate path and doubling gives the stated logarithm.
+Define
+\[
+ L=(L_1,\ldots,L_7),\qquad A=\Omega^{-1}L .
+\]
+
+\subsection{Integration paths}
+For $j=-3,\ldots,2$ start at $(j,1)$, set $\sigma=(-1)^j$, and
+integrate along the polygonal path with successive vertices
+\[
+ j+\mathrm i/8,\quad j+(\sigma+\mathrm i)/8,\quad j+\sigma/8.
+\]
+The real interval between $j$ and $j+\sigma/8$ contains just
+one root and $f$ is negative at the far endpoint. Deforming the
+path to the upper side of this interval shows that the real part
+of the integral is $-L_{j+4}/2$. For $j=-3,-1,1$ also compute
+$W_j=\int_j^{j+1}\omega$ on the positive sheet. The corresponding
+oval period is $L_{j+4}-L_{j+5}+2W_j$.
+
+The tenth path on $C_4$ is the segment defining $V$. On $C_1$
+substitute $x=1/u$ in the integral from $4$ to infinity. With
+$Q(x)=x^8 f_1(1/x)$ its component of index $k=0,1,2$ becomes
+\[
+ \int_0^{1/4}\frac{x^{2-k}\,dx}{\sqrt{Q(x)}}.
+\]
+All roots of $Q$ are real and the only one in $[-1/8,1/4]$ is
+zero. Take the path from $1/4$ through $1/4+\mathrm i/8$ and
+$(-1+\mathrm i)/8$ to $-1/8$. Let $I_j$ be the integral of
+$x^j\sqrt{Q(1/4)/Q(x)}\,dx$ along this path with the square root
+initially one. Since $\sqrt{Q(1/4)}=71/256$, the $k$th component
+of $L_7$ is $(512/71)\operatorname{Re} I_{2-k}$. The sign comes
+from reversing the interval and multiplying by $-2$.
+
+\subsection{Error bounds}
+Let $P$ denote the polynomial under the radical, of degree $d\le8$.
+On a straight segment $u=a+hw$, $0\le w\le1$, write
+\[
+ P(a+hw)/P(a)=1+\sum_{j=1}^d q_j w^j .
+\]
+Use the submultiplicative norm $|x+\mathrm i y|_1=|x|+|y|$.
+Bisect until $\sum_j2^j|q_j|_1\le1/2$. In the order just specified
+the numbers of segments are
+\[
+\begin{array}{c|rrrrrrrrrr}
+ c=4&65&51&44&44&44&52&74&50&56&54\\
+ c=1&55&42&34&34&35&42&60&36&40&47 .
+\end{array}
+\]
+On each segment $|a|_1\le4$ and $|h|_1\le1$.
+The normalized inverse square root has constant term $b_0=1$
+and coefficients given by
+\[
+ b_n=-\sum_{k=1}^{\min(d,n)}
+       \left(1-\frac{k}{2n}\right)q_k b_{n-k}.
+\]
+The binomial expansion gives $\sum_n 2^n|b_n|_1\le\sqrt2$.
+The recurrence has sum of coefficient norms at most $1/4$.
+
+Set $B=15\,100$ and $U=2^B$. Rounding each real and imaginary
+component down to a multiple of $1/U$ costs less than $2/U$
+in the chosen norm, so each computed $b_n$ has error below $3/U$.
+Truncation after $B+14$ terms beyond $b_0$ costs less than $1/U$.
+The program may stop earlier if the last $d$ computed
+coefficients all have norm at most $4/U$. The corresponding
+exact norms are then at most $7/U$, and each successive block of
+$d$ contracts by a factor of at least four. Thus the omitted
+tail has norm less than $64/U$ in either case. For the normalized
+endpoint multiplier $\sum b_n$ and each moment
+$\sum b_n/(n+r)$, $1\le r\le3$, the total error is at most
+\[
+ \frac{5(B+15)+64}{U}<\delta=\frac{2^{17}}{U},
+\]
+including rounding in the divisions.
+
+Both exact and computed normalized multipliers have norm less
+than two. After $\ell$ segments the error in the accumulated
+multiplier is at most $\ell 2^\ell(\delta+2/U)$ by induction,
+hence less than $2^{98}/U$.
+The three differentials use the moments multiplied by powers of
+$h$ and the coefficients of $1,a+hw,(a+hw)^2$. The sum of the
+coefficient norms for each polynomial is at most $25$.
+Including the final products and roundings gives an error per
+path component bounded by
+\[
+ 74\cdot32\bigl(2\cdot2^{98}/U+2^{74}\delta+10/U\bigr)
+     <2^{120}/U.
+\]
+The sum of the absolute multipliers in any assembled entry is at most eight. Every entry of the matrices $\widetilde\Omega$ and
+$\widetilde L$ thus differs from its true value by less than
+$\epsilon=2^{-14900}$.
+
+\subsection{Three linear forms}
+Set $\widetilde A=\widetilde\Omega^{-1}\widetilde L$. Exact
+rational inversion gives the first two bounds in each row below.
+The last follows from the Neumann series since
+$\|\Omega-\widetilde\Omega\|_\infty\le3\epsilon$, where the
+matrix norm is the maximum absolute row sum.
+\[
+ \begin{array}{c|ccc}
+ c&\|\widetilde\Omega^{-1}\|_\infty&
+       \max_{i,j}|\widetilde A_{ij}|&\|\Omega^{-1}\|_\infty\\ \hline
+ 4&<3.212&<0.58&<3.22\\
+ 1&<1.599&<0.74&<1.60
+ \end{array}
+\]
+From
+$\Omega(A-\widetilde A)=L-\widetilde L+
+(\widetilde\Omega-\Omega)\widetilde A$ we obtain
+\[
+ \max_{i,j}|A_{ij}-\widetilde A_{ij}|
+    <4\epsilon\|\Omega^{-1}\|_\infty<2^{-14500}.
+\]
+For $u\ge t\ge12$ we have $f_c(u)\ge c(1-14/144)u^7$.
+On either sheet the maximum norm of the real logarithm of
+$2D(t,z)$ obtained by integrating twice from infinity is at most
+$4/\sqrt{c(1-14/144)t}$. Its difference from $Ln$ is a real
+period. Hence for some $m\in\Z^3$,
+\begin{equation}\label{eq:forms}
+ \|An-m\|_\infty\le\frac{4\|\Omega^{-1}\|_\infty}
+ {\sqrt{c(1-14/144)t}}<\frac{8}{\sqrt t}.
+\end{equation}
+
+\begin{proof}[Proof of Proposition~\ref{prop:ball}]
+For $0\le s\le14\,500$ put $K=2^s$ and form the row lattice
+$\Lambda_s$ of
+\[
+ \begin{pmatrix}
+ I_7 & \lfloor K\widetilde A^{\mathsf T}\rfloor\\
+ 0 & K I_3
+ \end{pmatrix}.
+\]
+Each rounded entry differs from its true scaled value by less
+than two. Suppose $\|n\|_2<N$ and $t>(8K)^2$. The lattice vector
+with coefficients $(n,-m)$ has first seven coordinates $n$ and
+remaining coordinates bounded in absolute value by
+$1+2\sqrt7\,N$. It is nonzero by injectivity of the Abel map,
+and has Euclidean norm less than $10(N+1)$.
+
+For each scale and each curve we give ten integer rows in the
+supplement. They lie in $\Lambda_s$ and their determinant has
+absolute value $K^3$. Thus they form a basis.
+Let $\Delta_j$ be the Gram determinant of its first $j$ rows,
+with $\Delta_0=1$. Exact integer arithmetic gives
+$\Delta_j\ge L_s^2\Delta_{j-1}$ for every $j$ with $L_s$ as in
+the table. By orthogonal projection at the last nonzero
+coefficient of any integral combination, the norm of every
+nonzero lattice vector is at least $L_s$.
+\[
+ \begin{array}{r|r|rr|r}
+ s&N& L_s\ (c=4)& L_s\ (c=1)&\text{New bound}\\ \hline
+ 14\,500&10^{1250}&2^{4349}&2^{4349}&\|n\|_2<416\\
+ 42&416&5192&5568&\|n\|_2<25\\
+ 29&25&280&306&\|n\|_2<21
+ \end{array}
+\]
+In each row $L_s>10(N+1)$, forcing $t\le(8K)^2$. The new bound
+follows from
+\[
+ \frac7{20}\|n\|_2^2\le6(s+3)\log 2+15 .
+\]
+The last row completes the reduction.
+\end{proof}
+
+\section{The sieve and the surviving divisors}\label{sec:sieve}
+
+\subsection{The finite search}
+For each curve we apply the Mordell--Weil sieve
+\cite{bs,bmsst} to the closed ball $\|n\|_2\le21$, with both signs.
+At each prime in the table below the group $J_c(\F_p)$ is cyclic
+of order $m_p$, generated by the indicated reduction $T_p$.
+We check the order as in the saturation calculation. Define
+$b_{p,i}$ by $\overline G_i=b_{p,i}T_p$, and put
+\[
+ S_p=\{s\bmod m_p:sT_p=D(t,z),\ (t,z)\in C_c(\F_p)
+                   \text{ affine}\}.
+\]
+An integral point necessarily gives $b_p\cdot n\bmod m_p\in S_p$.
+The sets $S_p$ are obtained by enumerating the affine points.
+The last column counts the vectors left after each successive
+congruence for the given curve.
+\[
+\begin{array}{c|rcrrr}
+ c&p&T_p&m_p&\#S_p&\text{Vectors left}\\ \hline
+ 4&103&G_2&1\,075\,270&100&794\,482\\
+  &107&G_1&1\,237\,041&108&78\\
+  &79&G_1&475\,780&75&16\\ \hline
+ 1&103&G_1&1\,249\,443&116&794\,010\\
+  &109&G_1&1\,406\,736&119&68\\
+  &113&G_1&1\,491\,783&116&20
+\end{array}
+\]
+
+Split $n=(v,w)$ into blocks of three and four coordinates. Store
+each of the $38\,911$ triples of norm at most $21$ under its
+contribution to the first congruence. For each of the $961\,721$
+quadruples of norm at most $21$ and each $s\in S_{103}$ retrieve
+all matching triples. Test the sum of the two squared norms
+against $441$ and then apply the remaining two congruences.
+Every vector in the ball occurs in this procedure if it passes
+the first congruence. A second enumeration, storing the quadruples
+instead, gives the same lists.
+
+Let $e_i$ be the standard basis vectors in $\Z^7$, and put
+\[
+ \begin{aligned}
+ u&=(1,1,1,1,1,1,0),\\
+ v&=(-2,0,0,-1,-2,-2,0),\\
+ w&=(-1,1,-1,-1,1,-1,-1).
+ \end{aligned}
+\]
+Up to sign, the survivors are $e_1,\ldots,e_6,u,v$ for $C_4$.
+For $C_1$ there are just two further vectors, $e_7$ and $w$.
+
+\subsection{Identification of the classes}
+Write $[n]=\sum_i n_i G_i$. The divisor of $z-1$ gives
+$[u]=D(3,-1)$ on both curves. The following identity explains why
+the same additional vector $v$ survives both sieves.
+
+\begin{lemma}\label{lem:extra}
+Put $A(T)=(T+3)(T-1)(T-2)$ and $h_c(T)=1-6cTA(T)$.
+On each curve,
+\[
+ [v]=D\bigl(1/(36c),h_c(1/(36c))\bigr).
+\]
+\end{lemma}
+\begin{proof}
+The identity $(T+2)(T+1)(T-3)+12=A(T)$ gives
+\[
+ f_c(T)-h_c(T)^2=cT A(T)^2(1-36cT).
+\]
+The function $z-h_c(t)$ has a pole of order eight at infinity.
+It vanishes twice at each of $(-3,1),(1,1),(2,1)$, once at
+$(0,1)$ and once at the displayed point. Its divisor gives the
+assertion.
+\end{proof}
+
+The two points for $[v]$ are
+\[
+ \left(\frac1{144},\frac{145151}{17915904}\right)
+ \quad\text{and}\quad
+ \left(\frac1{36},\frac{9071}{279936}\right),
+\]
+respectively. Neither abscissa is integral.
+
+On $C_1$ the last class $[w]$ is also obtained by interpolation.
+Put $g(T)=1+\frac14(T+3)(T+1)T(T-2)$. Then
+\[
+ f_1(T)-g(T)^2=-\frac1{16}(T-4)(T-11)\prod_{j=-3}^2(T-j).
+\]
+In increasing order of the roots, $g$ takes the values
+$1,-1,1,1,-1,1,71,4159$. Taking the divisor of $z-g(t)$ gives
+\[
+ D(11,4159)=-G_1+G_2-G_3-G_4+G_5-G_6-G_7=[w].
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:curve}]
+The Abel map is injective, and changing the sign of a vector
+changes the sign of the ordinate. By Proposition~\ref{prop:ball}
+and the preceding list there is no integral point with $t\ge12$.
+For $t\le-4$ both polynomials are negative, and for $-3\le t\le3$
+both are one. Direct square tests at $4\le t\le11$ give no point
+on $C_4$ and just $(4,\pm71),(11,\pm4159)$ on $C_1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:products}]
+For $x,y>0$ we have $t\ge4$ and $z>0$ in \eqref{eq:curves}.
+Theorem~\ref{thm:curve} excludes $C_4$. On $C_1$ the two values
+of $4z+5$ are $17^2$ and $129^2$. Thus $x=t-3$ and
+$y=(\sqrt{4z+5}-3)/2$ give exactly $(1,7)$ and $(8,63)$.
+\end{proof}
+
+\begin{corollary}
+Put $Z_k=\{1-k,\ldots,0\}$. The complete integer solution sets
+for $P_7(x)=P_2(y)$ and $P_7(x)=P_4(y)$ are, respectively,
+\[
+ Z_7\times Z_2,\qquad
+ (Z_7\times Z_4)\cup\{(1,7),(1,-10),(8,63),(8,-66)\}.
+\]
+\end{corollary}
+\begin{proof}
+The Cartesian products account for common value zero. At $t=4,11$
+on $C_1$ the negative choices of $z$ give $4z+5<0$. For the
+positive choices the involution $y\mapsto-3-y$ gives the two
+additional solutions.
+\end{proof}
+
+\section*{Computational supplement}
+The programs, data and run log for both curves are available at
+\begin{center}
+\url{https://github.com/apinter1967/7-24}
+\end{center}
+Revision \texttt{b2845d5} contains the archive
+\texttt{seven\_two\_four\_verification.zip} and its unpacked files.
+The command \mbox{\texttt{python verify.py}} certifies both class groups,
+recomputes the integrals and checks the remaining calculations.
+The programs use PARI/GP and Python with NumPy and
+gmpy2. Floating-point arithmetic guides the choice of lattice
+bases. Membership, determinants and lower bounds on lengths are
+checked over the integers. No network access is required after
+installation.
+
+\section*{Use of AI tools}
+OpenAI GPT-6 assisted in
+writing and testing the verification programs for both equations
+and in drafting and editing the manuscript. The author used
+ChatGPT~6 to polish the mathematical English. The author is
+responsible for the mathematical content and the computations.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{6pt plus 1pt minus 1pt}
+\interlinepenalty=10000
+\hyphenpenalty=10000
+\rightskip=0pt plus 2.2em
+\tolerance=3200
+\emergencystretch=2em
+
+\bibitem{bk}
+D.~W.~Boyd and H.~H.~Kisilevsky,
+\emph{The Diophantine equation \mbox{$u(u+1)(u+2)(u+3)=v(v+1)(v+2)$}},
+Pacific J. Math. \textbf{40}~(1972), \mbox{23--32}.
+\doi{10.2140/pjm.1972.40.23}
+
+\bibitem{bs}
+N.~Bruin and M.~Stoll,
+\emph{The Mordell--Weil sieve: proving non-existence of rational points on curves},
+LMS J. Comput. Math. \textbf{13}~(2010), \mbox{272--306}.
+\doi{10.1112/S1461157009000187}
+
+\bibitem{bmsst}
+Y.~Bugeaud, M.~Mignotte, S.~Siksek, M.~Stoll and Sz.~Tengely,
+\emph{Integral points on hyperelliptic curves},
+Algebra Number Theory \textbf{2}~(2008), \mbox{859--885}.
+\doi{10.2140/ant.2008.2.859}
+
+\bibitem{gr}
+H.~R.~Gallegos-Ruiz,
+\emph{Computing integral points on genus~2 curves estimating hyperelliptic logarithms},
+Acta Arith. \textbf{187}~(2019), \mbox{329--344}.
+\doi{10.4064/aa170315-16-4}
+
+\bibitem{hp}
+L.~Hajdu and \'A.~Pint\'er,
+\emph{Combinatorial Diophantine equations},
+Publ. Math. Debrecen \textbf{56}~(2000), \mbox{391--403}.
+\doi{10.5486/PMD.2000.2179}
+
+\bibitem{ht}
+L.~Hajdu and R.~Tijdeman,
+\emph{The Diophantine equation $f(x)=g(y)$ for polynomials with simple rational roots},
+J. Lond. Math. Soc. (2) \textbf{108}~(2023), \mbox{309--339}.
+\doi{10.1112/jlms.12746}
+
+\bibitem{mb}
+R.~A.~MacLeod and I.~Barrodale,
+\emph{On equal products of consecutive~integers},
+Canad. Math. Bull. \textbf{13}~(1970), \mbox{255--259}.
+\doi{10.4153/CMB-1970-052-8}
+
+\bibitem{mordell}
+L.~J.~Mordell,
+\emph{On the integer solutions of \mbox{$y(y+1)=x(x+1)(x+2)$}},
+Pacific J. Math. \textbf{13}~(1963), \mbox{1347--1351}.
+\doi{10.2140/pjm.1963.13.1347}
+
+\bibitem{five}
+\'A.~Pint\'er,
+\emph{Products of five consecutive integers equal to
+products of two or four consecutive integers},
+\mbox{\href{https://arxiv.org/abs/2612.14525}{arXiv:2612.14525}} (2026).
+\doi{10.48550/arXiv.2612.14525}
+
+\bibitem{seven}
+\'A.~Pint\'er,
+\emph{Equal products of seven and four consecutive integers},
+\mbox{\href{https://arxiv.org/abs/2612.14536}{arXiv:2612.14536}} (2026).
+\doi{10.48550/arXiv.2612.14536}
+
+\bibitem{sst}
+N.~Saradha, T.~N.~Shorey and R.~Tijdeman,
+\emph{On arithmetic progressions with equal products},
+Acta Arith. \textbf{68}~(1994), \mbox{89--100}.
+\doi{10.4064/aa-68-1-89-100}
+
+\bibitem{descent}
+M.~Stoll,
+\emph{Implementing 2-descent for Jacobians of hyperelliptic curves},
+Acta Arith. \textbf{98}~(2001), \mbox{245--277}.
+\doi{10.4064/aa98-3-4}
+
+\bibitem{stoll}
+M.~Stoll,
+\emph{An explicit theory of heights for hyperelliptic
+Jacobians of genus three},
+in: G.~B\"ockle, W.~Decker and G.~Malle (eds.),
+Algorithmic and Experimental Methods in Algebra, Geometry, and Number Theory,
+Springer, Cham, 2017,~\mbox{665--715}.
+\doi{10.1007/978-3-319-70566-8_29}
+
+\end{thebibliography}
+\end{document}

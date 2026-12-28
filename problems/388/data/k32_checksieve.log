@@ -1,0 +1,1 @@
+CHECKDONE k=32 x=[1,1000000000] X=[33,2000000031] primes 3001..3533 pass=80 survivors=0

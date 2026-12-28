@@ -1,0 +1,9 @@
+  Q > 0 on [X1, oo): ok
+  Q' > 0 on [X1, oo): ok
+  F > 0 on [X1, oo): ok
+  sigma*S > 0 on [X1, oo): ok
+  mono > 0 on [X1, oo): ok
+k=40: part 0/4 OK: lines 0..496879 (j = -1..-496880), left-of-X1=0; J=1987521
+k=40: part 1/4 OK: lines 496880..993759 (j = -496881..-993760), left-of-X1=0; J=1987521
+k=40: part 2/4 OK: lines 993760..1490639 (j = -993761..-1490640), left-of-X1=0; J=1987521
+k=40: part 3/4 OK: lines 1490640..1987519 (j = -1490641..-1987520), left-of-X1=2; J=1987521

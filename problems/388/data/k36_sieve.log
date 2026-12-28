@@ -1,0 +1,4 @@
+DONE k=36 xlo=1 xhi=5000000000 primes=367..719 stageA_pass=300344 survivors=0
+DONE k=36 xlo=5000000001 xhi=10000000000 primes=367..719 stageA_pass=300331 survivors=0
+DONE k=36 xlo=10000000001 xhi=15000000000 primes=367..719 stageA_pass=299284 survivors=0
+DONE k=36 xlo=15000000001 xhi=20000000000 primes=367..719 stageA_pass=299358 survivors=0

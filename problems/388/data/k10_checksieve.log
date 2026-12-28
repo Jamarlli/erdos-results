@@ -1,0 +1,1 @@
+CHECKDONE k=10 x=[1,100000] X=[11,200009] primes 3001..3533 pass=0 survivors=0

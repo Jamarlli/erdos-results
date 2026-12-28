@@ -1,0 +1,28 @@
+k=6: D=2, deg S=2, xmax=100, X1=207, sigma=-1, J=3
+  condition Q > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition Q' > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition F > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition sigma*S > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition mono > 0 on [X1,oo): all Taylor coefficients at X1 positive
+k=6 part 0/1: OK, 0 brackets, 2 left-of-X1, j = -1..-2
+k=8: D=1, deg S=2, xmax=100, X1=209, sigma=-1, J=3
+  condition Q > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition Q' > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition F > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition sigma*S > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition mono > 0 on [X1,oo): all Taylor coefficients at X1 positive
+k=8 part 0/1: OK, 0 brackets, 2 left-of-X1, j = -1..-2
+k=28: D=1, deg S=12, xmax=100000000, X1=200000029, sigma=-1, J=266
+  condition Q > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition Q' > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition F > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition sigma*S > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition mono > 0 on [X1,oo): all Taylor coefficients at X1 positive
+k=28 part 0/1: OK, 263 brackets, 2 left-of-X1, j = -1..-265
+k=32: D=1, deg S=14, xmax=1000000000, X1=2000000033, sigma=-1, J=10346
+  condition Q > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition Q' > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition F > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition sigma*S > 0 on [X1,oo): all Taylor coefficients at X1 positive
+  condition mono > 0 on [X1,oo): all Taylor coefficients at X1 positive
+k=32 part 0/1: OK, 10343 brackets, 2 left-of-X1, j = -1..-10345

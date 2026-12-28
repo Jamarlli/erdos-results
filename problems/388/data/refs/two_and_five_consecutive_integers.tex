@@ -1,0 +1,553 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,hmargin=27mm,top=25mm,bottom=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Products of five consecutive integers equal to products of two or four consecutive integers},pdfauthor={Akos Pinter}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\hhat}{\widehat h}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\AJ}{\iota}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{1em}
+\title{Products of five consecutive integers equal to products of two or four consecutive integers}
+\author{\'Akos Pint\'er\\[3pt]
+  \small Institute of Mathematics, University of Debrecen, Hungary\\
+  \small \href{https://orcid.org/0000-0002-4586-182X}{ORCID 0000-0002-4586-182X}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+In 1970 MacLeod and Barrodale conjectured that a product of two consecutive positive integers cannot equal a product of \(\ell\) consecutive positive integers for any \(\ell\ge4\). They proved the cases \(\ell=4,6,8,12\). We settle the case \(\ell=5\). Writing \(P_k(x)=x(x+1)\cdots(x+k-1)\), we determine all integral solutions of \(P_5(x)=P_2(y)\) and \(P_5(x)=P_4(y)\). The latter equation has the unique positive solution \(P_5(1)=P_4(2)=120\). We determine the integral points on the two associated genus-two curves, whose Jacobians have ranks four and three. In each case, two-descent and an explicit height bound reduce the problem to bounding two real Abelian integrals. Lattice reduction and a finite Mordell--Weil sieve complete both proofs.
+\end{abstract}
+
+\section{Introduction}
+
+Write \(P_k(a)=a(a+1)\cdots(a+k-1)\). Mordell \cite{Mordell} showed that \(P_2(b)=P_3(a)\) has precisely two positive solutions, given by \(2\cdot3=1\cdot2\cdot3\) and \(14\cdot15=5\cdot6\cdot7\). MacLeod and Barrodale \cite{MB} conjectured that \(P_2(b)=P_\ell(a)\) has no positive solutions for any \(\ell\ge4\). They proved this for \(\ell=4,6,8,12\) and found no solution for \(\ell=5\) in their search up to \(\max(a,b)=10^4\).
+
+Earlier work gives finiteness results for the equations considered here. Saradha, Shorey and Tijdeman \cite[Theorem~1]{SST} effectively bounded the positive integral solutions when the shorter length is \(2\) or \(4\), the longer length is odd, and both common differences are fixed. Beukers, Shorey and Tijdeman \cite[Theorem~1.1]{BST} showed, in particular, that \(P_2(b)=P_5(a)\) has only finitely many rational solutions. We give the full set of integral solutions for both pairs of lengths.
+
+\begin{theorem}\label{thm:main}
+The set of all \((x,y)\in\Z^2\) satisfying
+\[
+               x(x+1)(x+2)(x+3)(x+4)=y(y+1)
+\]
+is \(\{-4,-3,-2,-1,0\}\times\{-1,0\}\). In particular, the equation has no solution in positive integers.
+\end{theorem}
+
+\begin{theorem}\label{thm:four}
+The integral solutions of \(P_5(x)=P_4(y)\) are
+\[
+ \bigl(\{-4,-3,-2,-1,0\}\times\{-3,-2,-1,0\}\bigr)
+ \ \cup\ \{(1,2),(1,-5)\}.
+\]
+In particular, \(1\cdot2\cdot3\cdot4\cdot5=2\cdot3\cdot4\cdot5\) is the only solution in positive integers.
+\end{theorem}
+
+The solution \(P_5(1)=P_4(2)\) belongs to the family \(P_{k+1}(1)=P_k(2)\). The assertion in Theorem~\ref{thm:four} is its uniqueness. The identity \(P_4(y)+1=(y^2+3y+1)^2\) leads to a second genus-two curve, whose integral points we determine in Section~\ref{sec:four}.
+
+Several other pairs of lengths have been settled. Boyd and Kisilevsky \cite{BK} determined all three positive solutions for lengths \(3\) and \(4\). Hajdu and Pint\'er \cite[Theorem~1(a)]{HP} showed that \(P_4(7)=P_6(2)=5040\) is the only positive solution for lengths \(4\) and \(6\). For \(P_k(b)=P_{mk}(a)\), \(k\ge2\), the results of Saradha and Shorey \cite{SS90,SS91} and Mignotte and Shorey \cite{MS} cover \(2\le m\le6\). The only positive solution in these families is \(P_3(8)=P_6(1)=720\). Nguyen Xuan Tho \cite{Tho} gave an elementary proof for \(m=2\). Hajdu and Tijdeman \cite[Section~2.3]{HT} survey this family of equations.
+
+There is also a close binomial analogue. With \(X=x+4\) and \(Z=y+1\), the equation of Theorem~\ref{thm:main} becomes \(\binom{Z}{2}=60\binom{X}{5}\). Bugeaud, Mignotte, Siksek, Stoll and Tengely \cite[Theorem~1.2]{BMSST} determined all integral solutions when the coefficient is \(1\). Yuan's theorem \cite{Yuan} gives effective finiteness for our coefficient after writing \(480\binom{X}{5}=(2Z-1)^2-1\). Another route to effective finiteness uses the result of Hajdu, Pint\'er, Tengely and Varga \cite[Proposition~3.1]{HPTV} on roots of odd multiplicity, applied to \(4P_5(x)+1\).
+
+For Theorem~\ref{thm:main}, put \(t=x+2\), \(Y=2y+1\), and define
+\begin{equation}\label{eq:curve}
+ P(T)=T(T^2-1)(T^2-4),\qquad C:\quad Y^2=F(t)=4P(t)+1.
+\end{equation}
+Every integral point of \(C\) has \(Y\) odd. For \(t\le-3\) the right-hand side is negative, and for \(-2\le t\le2\) it equals \(1\). It remains to exclude \(t\ge3\). We may take \(Y>0\) by the hyperelliptic involution.
+
+The proof uses an explicit bound of Bugeaud, Mignotte, Siksek, Stoll and Tengely \cite{BMSST} and reduction by hyperelliptic logarithms in the sense of Gallegos-Ruiz \cite{GR}. On each of our curves the five finite branch points are real. The intervals between them supply a real period basis, so only two real linear forms are required. Sections~\ref{sec:descent}--\ref{sec:sieve} develop the argument for \(4P(t)+1\). Section~\ref{sec:four} applies it to \(P(t)+1\), with a basis of rank three.
+
+The verification scripts for both curves, written for Magma V2.29-10 and Python 3.11 or later with NumPy, are available at \url{https://github.com/apinter1967/5-24}.
+
+\subsection*{The elementary argument for even lengths}
+
+When the longer block has even length, the consecutive-squares argument used in \cite{MB,HP} is an elementary instance of Runge's method. The two branches at infinity have leading terms \(\pm\sqrt c\,X^m\), both defined over \(\Q\).
+
+\begin{proposition}\label{prop:even}
+Fix \(s\in\{2,4\}\) and an even integer \(2m>s\). All positive solutions of \(P_s(b)=P_{2m}(a)\) can be determined by an elementary finite search.
+\end{proposition}
+\begin{proof}
+The identities
+\[
+ 4P_2(b)+1=(2b+1)^2,\qquad P_4(b)+1=(b^2+3b+1)^2
+\]
+reduce the problem to finding the square values of \(F(X)=cP_{2m}(X)+1\), where \(c=4\) for \(s=2\) and \(c=1\) for \(s=4\). The polynomial \(F\) takes a negative value at \(-1/2\). Indeed, \(P_4(-1/2)=-15/16\), and \(2m=4\) occurs only for \(c=4\). For \(2m\ge6\) one has \(P_{2m}(-1/2)\le P_6(-1/2)=-945/64\). Thus \(F\) cannot be a square polynomial.
+
+Let \(Q\in\Q[X]\) be the polynomial part of the Laurent expansion of \(\sqrt{F(X)}\) at infinity, with leading coefficient \(\sqrt c\). Its coefficients are found by cancelling the terms of degrees \(2m,2m-1,\ldots,m\) in \(F-Q^2\). Let \(d_0\) be the least positive integer such that \(Q_0=d_0Q\in\Z[X]\), and put \(R_0=d_0^2F-Q_0^2\). Then \(R_0\ne0\) and \(\deg R_0<m\). For all sufficiently large positive integers \(a\),
+\[
+                      0<|R_0(a)|<2Q_0(a)-1 .
+\]
+Indeed, let \(a_0\) be the first positive integer strictly larger than every real root of \(Q_0\), \(R_0\), and \(2Q_0-1\pm R_0\). For \(a\ge a_0\) the displayed inequalities place \(d_0^2F(a)\) strictly between \(Q_0(a)^2\) and one of its neighbouring squares. It remains to check \(1\le a<a_0\) and recover \(b\) from the corresponding square.
+\end{proof}
+
+For the four lengths below the construction gives the same cutoff for \(s=2\) and \(s=4\).
+\[
+\begin{array}{c|rrrr}
+\ell &10&14&18&22\\ \hline
+a_0&20\,277&20\,606\,984&153\,119\,304\,152&452\,420\,485\,347\,121
+\end{array}
+\]
+The cutoffs can be checked using integer polynomial arithmetic. At each listed \(a_0\), the coefficients of each of the four polynomials translated by \(X\mapsto X+a_0\) have the sign of its leading coefficient or are zero, and its constant term is nonzero. At least one polynomial changes sign or vanishes between \(a_0-1\) and \(a_0\).
+
+For example, in the case \(P_4(b)=P_6(a)\), put \(u=2a+5\) and \(Q_1=2u^3-35u\). Direct expansion gives
+\[
+       256\bigl(P_6(a)+1\bigr)=Q_1^2-189u^2-644 .
+\]
+For \(u\ge49\), \(0<189u^2+644<2Q_1-1\), so the right-hand side lies between \((Q_1-1)^2\) and \(Q_1^2\). Of the remaining \(a=1,\ldots,21\), only \(a=2\) gives a square, namely \(P_6(2)+1=71^2\), which gives \(b=7\). This recovers the result of \cite{HP}. For both equations with five factors, \(cP_5(X)+1\) has odd degree, so the polynomial approximation by a square used above is unavailable.
+
+\section{Descent and an initial bound}\label{sec:descent}
+
+Let \(J=\operatorname{Jac}(C)\) and \(\AJ(Q)=[Q-\infty]\). For \(j=-2,-1,0,1,2\), write \(D_j=\AJ((j,1))\). Using Magma \cite{Magma}, the script \texttt{product\_checks.m} computes
+\begin{equation}\label{eq:basis}
+        J(\Q)=\Z D_{-2}\oplus\Z D_{-1}\oplus\Z D_0\oplus\Z D_1 .
+\end{equation}
+Use the integral model \(y^2+y=P(t)\), with \(Y=2y+1\). At the good primes \(3\) and \(5\) the Jacobian orders are \(27\) and \(71\), respectively. Prime-to-\(p\) torsion injects under good reduction at \(p\). These two orders exclude every torsion prime, including \(3\) and \(5\). The same argument, with the same orders, applies to the second curve in Section~\ref{sec:four}.
+
+For this model \texttt{TwoSelmerGroup} gives a group of order \(16\), hence an upper rank bound of four. The classes obtained from rational points already generate a subgroup of this rank. To saturate it, Magma bounds the covering radius of its Mordell--Weil lattice and converts the resulting canonical-height bound to a search bound on the Kummer surface. It suffices here to search to multiplicative height \(1\). All \(21\) points found in that search belong to the known subgroup. Thus \texttt{MordellWeilGroupGenus2} certifies the full group. In its coordinates the four displayed classes have determinant of absolute value \(1\), proving \eqref{eq:basis}. Both group computations use the Minkowski bound to verify the class group. Finally the divisor of \(y\) gives \(\sum_{j=-2}^2D_j=0\).
+
+\begin{lemma}\label{lem:classes}
+Let \(\theta\) be a root of \(F\), put \(\alpha=2\theta\) and let \(K=\Q(\alpha)\). If \((t,Y)\in C(\Z)\) with \(t\ge3\), then \(2t-\alpha=\kappa\xi^2\) for some \(\xi\in K\), where
+\[
+ \kappa\in\{2,\ 2(\alpha+4)(\alpha+2),\ 2\alpha(\alpha-2),\ 4-\alpha\}.
+\]
+Every listed \(\kappa\) is a totally positive algebraic integer.
+\end{lemma}
+\begin{proof}
+The \(2\)-adic Newton polygon of \(F\) consists of a single segment of slope \(2/5\). Its horizontal length is \(5\), so \(F\) is irreducible over \(\Q_2\). The signs of \(F\) at the endpoints put its five roots, in increasing order, in
+\[
+ (-5/2,-2),\quad(-1,-1/2),\quad(-1/2,0),\quad(1,3/2),\quad(3/2,2).
+\]
+On the monic model \((Y/2)^2=P(t)+1/4\), the usual two-descent map on \(J(\Q)/2J(\Q)\) sends \(\AJ((u,v))\) to the class of \(u-\theta\) in \(K^\times/K^{\times2}\) \cite{Stoll}. By \eqref{eq:basis}, the classes \(j-\theta\), for \(j=-2,-1,0,1\), generate its image. The first two generators have sign pattern \(+----\) under the five real embeddings, and the last two have pattern \(+++--\). The two patterns are independent. Since \(t-\theta\) is totally positive, each pair of generators occurs with equal exponents modulo \(2\). This leaves the four classes
+\[
+ 1,\qquad(\theta+2)(\theta+1),\qquad\theta(\theta-1),\qquad 2-\theta .
+\]
+The product of the five elements \(j-\theta\), \(-2\le j\le2\), is \(1/4\), which explains the last representative. Multiply by \(2\) and clear square denominators. Finally, \(\alpha\) satisfies \(Z^5-20Z^3+64Z+8=0\), proving integrality.
+\end{proof}
+
+\begin{lemma}\label{lem:initial}
+Every integral point in the range \(t\ge3\) satisfies \(\log t<10^{1900}\).
+\end{lemma}
+\begin{proof}
+We apply \cite[Theorem~9.2]{BMSST} to \(2t-\alpha=\kappa\xi^2\). We record explicit estimates to specify the initial size of the reduction. Write \(\alpha_i,\kappa_i\) for corresponding conjugates. For \(i\ne j\), put
+\[
+ B_{ij}=\Q(\alpha_i,\alpha_j),\qquad K_{ij}=B_{ij}(\sqrt{\kappa_i\kappa_j}).
+\]
+The root intervals give \(|\alpha_i|<5\), \(0<\kappa_i<200\). Thus the discriminant of \(\Q(\alpha_i)\) is bounded in absolute value by \(10^{20}\). Over this field the minimal polynomial of \(\alpha_j\) has degree at most four. Its discriminant has absolute norm at most \(10^{60}\), by the same bound \(10\) for all root differences. The relative discriminant formula gives
+\[
+ [B_{ij}:\Q]\le20,\quad |D_{B_{ij}}|\le10^{140},\quad
+ [K_{ij}:\Q]\le40,\quad |D_{K_{ij}}|\le10^{280}(4\cdot200^2)^{20}<10^{385}.
+\]
+The last estimate uses the discriminant of \(X^2-\kappa_i\kappa_j\) when the extension is quadratic. The compositum \(L\) in the theorem is obtained by adjoining three distinct roots and two square roots. It has degree at most \(5\cdot4\cdot3\cdot4=240\). All these fields are totally real.
+
+We use the notation of \cite[Sections~4--9]{BMSST}. In Lemma~5.1 take \(s=1.1\). The fields \(K_{ij}\) are totally real, \(w=2\), \(d\le40\) and \(\Gamma(0.55)<2\). With \(|D_{K_{ij}}|<10^{385}\), the regulator bound is at most
+\(2(10^{385})^{0.55}(1.1)^{41}10^{39}<10^{280}\).
+Write \(R=10^{280}\) for a common upper bound on the regulators.
+
+For each \(K_{ij}\) put \(d=[K_{ij}:\Q]\), \(u=d-1\) and
+\(\delta_d=\tfrac14(\log\log d/\log d)^3\). Since \(u\) is the unit rank, \cite[Lemmas~6.1--6.3]{BMSST} give the following bounds. A star denotes the maximum over the three fields.
+\[
+\begin{array}{@{}c l l@{}}
+\toprule
+ &\text{value in degree }d&\text{upper bound for the maximum}\\
+\midrule
+c_1 & (u!)^2/(2^{u-1}d^u) & c_1^*<10^{19}\\
+c_4 & ud\,c_1 d^u/\delta_d & c_4^*<3\cdot10^{86}\\
+c_5 & u^{u+1}/(2\delta_d^{\,u-1}) & c_5^*<5\cdot10^{137}\\
+\bottomrule
+\end{array}
+\]
+For a rational check, use \(\delta_d>0.0064\) for \(5\le d\le9\) and \(\delta_d>0.01107\) for \(10\le d\le40\). These follow by evaluating the endpoints, since \(v\mapsto\log(v)/v\) has a single maximum. The Python script \texttt{product\_checks.py} checks the resulting \(36\) substitutions by exact arithmetic.
+
+Put \(r=\max(d-1)\le39\), the maximum being taken over the three fields. Lemma~4.2 gives \(\delta_d>10^{-3}\) throughout \(5\le d\le240\). Thus Lemma~7.1 gives \(\partial_{L/L},\partial_{L/K_{ij}}<10^6\), and Lemma~7.2 gives
+\[
+ C(L,2r+1)\le3\cdot30^{83}\,80^{11/2}\,240^2(1+\log240)<10^{145}.
+\]
+The norm parameter in \cite[Theorem~9.2]{BMSST} is at most \(2000^{40}\), while \(h(\kappa)<\log200\) and \(h(\alpha)<\log5\). Hence \(H^*\le c_5^*R+40\log2000+\log200<10^{418}\). Substitution yields
+\[
+ A_1^*=2H^* C(L,2r+1)(c_1^*)^2\partial_{L/L}
+        \bigl(\max_{i,j}\partial_{L/K_{ij}}\bigr)^{2r} R^2
+  <10^{1636}.
+\]
+Here the maximum ranges over the three pairs in the theorem. Since
+\(A_2^*=2H^*+A_1^*(1+\log((2r+1)\max\{c_4^*,1\}))\),
+the stated inequality follows on substituting into the bound for \(\log(2t)\) in that theorem.
+\end{proof}
+
+\section{Real logarithms and the coefficient bound}\label{sec:arch}
+
+For an integral point \(Q=(t,Y)\) under consideration, write
+\[
+ \AJ(Q)=\sum_{j=-2}^1 n_jD_j,\qquad
+ n=(n_{-2},n_{-1},n_0,n_1)^{\mathsf T},\qquad N=\norm{n}_2 .
+\]
+
+\subsection{The height pairing}
+
+We normalize the canonical height by
+\(\hhat(D)=\lim_{m\to\infty}4^{-m}h_K(2^mD)\), where \(h_K\) denotes the logarithmic projective height on the Kummer surface of the model \eqref{eq:curve}. Its coordinates at \(\AJ(Q)\) are \((0:1:t:4t^2)\). For \(t\ge3\),
+\[
+                   h_K(\AJ(Q))=\log4+2\log t .
+\]
+We shall use \(h_K-2\le\hhat\le h_K+100\). The Magma script verifies the lower bound for both models. For the upper bound write \(f=cP+1\), where \(c=4\) here and \(c=1\) in Section~\ref{sec:four}. Let \(\delta_1,\ldots,\delta_4\) be Flynn's homogeneous duplication quartics \cite[Appendix~C]{Flynn}. For \(|k_i|\le1\), apply the triangle inequality before collecting terms. Replace each \(k_i\) by \(1\), each \(f_i\) by \(|f_i|\), and each subtraction by addition. With \((|f_0|,\ldots,|f_6|)=(1,4c,0,5c,0,c,0)\), the four upper bounds are
+\[
+\begin{array}{@{}c|rrrr@{}}
+ c &|\delta_1|&|\delta_2|&|\delta_3|&|\delta_4|\\ \hline
+ 4&24\,404&159\,048&56\,752&422\,337\\
+ 1&728&3\,153&1\,840&2\,892
+\end{array}
+\]
+The Python function \texttt{flynn\_bounds} evaluates the formulas linked in \cite{Flynn}. By homogeneity, \(h_K(2D)\le4h_K(D)+\log422337\) on both models. Iteration gives \(\hhat(D)-h_K(D)\le(\log422337)/3<4.32\), which suffices for the common allowance \(100\).
+
+Let \(H_{\mathrm{MW}}\) be the symmetric matrix for which \(\hhat(\sum n_jD_j)=n^{\mathsf T}H_{\mathrm{MW}}n\). We verify \(H_{\mathrm{MW}}>\tfrac15 I_4\) using only a rational matrix test after the height bounds above. For a divisor \(D\), let \(b(D)\) be the bit length of the largest absolute value among the primitive integral Kummer coordinates of \(128D\). Then
+\[
+ \frac{(b(D)-1)\log2-2}{16384}
+ \le\hhat(D)\le\frac{b(D)\log2+100}{16384}.
+\]
+For the four basis divisors the bit lengths are \(37925,21201,16968,21944\). For their six pairwise sums, in lexicographic order of the pairs, they are \(58143,38699,34003,38879,27090,36549\). Polarization gives intervals for the entries of \(H_{\mathrm{MW}}\). If \(M\) is their midpoint matrix and \(e\) is the largest row sum of the radii, then \(\norm{H_{\mathrm{MW}}-M}_2\le e\). The Python script checks positivity of the four leading principal minors of \(M-(e+1/5)I_4\) using rational arithmetic. We obtain
+\begin{equation}\label{eq:N}
+                 N^2\le5(2\log t+102).
+\end{equation}
+In particular Lemma~\ref{lem:initial} gives \(N<10^{951}\). We retain the looser \(N<10^{1501}\) in the first reduction to indicate the margin in that computation.
+
+\subsection{A real period basis}
+
+Let \(r_1<\cdots<r_5\) be the roots of \(F\). On each interval where \(F>0\), take the positive square root and set
+\[
+ \omega=\begin{pmatrix}1\\u\end{pmatrix}\frac{\dd u}{\sqrt{F(u)}},\qquad
+ \Omega=\left(2\int_{r_1}^{r_2}\omega\ \bigg|\ 2\int_{r_3}^{r_4}\omega\right).
+\]
+The real period lattice is \(\Omega\Z^2\). Indeed, for each of the four adjacent finite branch intervals, a path out on one sheet and back on the other defines a closed cycle. Consecutive cycles meet once up to sign and all other pairs have intersection zero. Their intersection matrix has determinant one, so these cycles form an integral homology basis. The second and fourth cycles have purely imaginary periods. Their imaginary parts are linearly independent, since the ratio of the second coordinate to the first is a weighted mean of \(u\) in the corresponding open interval. These two intervals are disjoint.
+
+Write \(r(j)=r_{j+3}\) for \(j=-2,-1,0,1\) and define
+\[
+       L_j=2\int_{r(j)}^j\omega,\qquad
+       A=\Omega^{-1}\bigl(L_{-2}\mid L_{-1}\mid L_0\mid L_1\bigr).
+\]
+Since \(2[(r(j),0)-\infty]=0\), the vector \(L_j\) is a logarithm of \(2D_j\). A real logarithm of \(2\AJ(Q)\) is \(-2\int_t^\infty\omega\). The two expressions for \(2\AJ(Q)\) therefore give some \(m\in\Z^2\) with
+\begin{equation}\label{eq:small}
+ An-m=-2\Omega^{-1}\int_t^\infty\omega,\qquad
+                 \norm{An-m}_\infty\le 10t^{-1/2}.
+\end{equation}
+For the bound, \(\sqrt{F(u)}\ge u^{5/2}\) for \(u\ge3\), so each coordinate of \(2\int_t^\infty\omega\) is at most \(4t^{-1/2}\) in absolute value. The maximum absolute row sum of \(\Omega^{-1}\) is less than \(2\), as follows from the enclosures below. To six decimal places the matrices are
+\[
+ \Omega\simeq\begin{pmatrix}0.947167&1.414938\\-1.312142&0.643980\end{pmatrix},
+ \qquad
+ A\simeq\begin{pmatrix}
+ 0.057212&-0.143626&0.071847&0.052434\\
+ -0.009668&-0.027928&0.129996&-0.148089
+ \end{pmatrix}.
+\]
+
+\subsection{Computing the integrals with a certified error}\label{sec:precision}
+
+For each \(j\) continue the positive branch from \(j\) along the polygonal path with successive vertices
+\[
+ j,\qquad j+i/8,\qquad j+\sigma/8+i/8,\qquad j+\sigma/8 ,
+\]
+where \(\sigma=-1,1,-1,1\) in increasing order of \(j\). The endpoints have opposite signs under \(F\), and the short real interval between them contains just \(r(j)\), by the isolating intervals of Lemma~\ref{lem:classes}. Deforming the path towards this interval shows that the real part of its integral equals \(\int_j^{r(j)}\omega\). The contribution beyond the root is purely imaginary, and the integral on a shrinking semicircle about the root tends to zero. Two further integrals over \([-2,-1]\) and \([0,1]\) give both period columns. For instance,
+\(\Omega_1=L_{-2}+2\int_{-2}^{-1}\omega-L_{-1}\).
+
+We bound the error in the Python computation of the integrals. Write \(|z|_1=|\Re z|+|\Im z|\) and \(\varepsilon=2^{-16100}\). A path segment \(c+hz\), \(0\le z\le1\), is bisected until
+\[
+ \frac{F(c+hz)}{F(c)}=1+\sum_{k=1}^5 a_kz^k,\qquad
+                       \sum_{k=1}^5 2^k|a_k|_1\le\tfrac12.
+\]
+All subdivision decisions use rational arithmetic. The six paths each require at most \(39\) segments. If \(\sum b_nz^n=(1+\sum a_kz^k)^{-1/2}\), differentiation gives
+\begin{equation}\label{eq:taylor}
+ b_0=1,\qquad b_n=-\sum_{k=1}^{\min(5,n)}
+                \left(1-\frac{k}{2n}\right)a_k b_{n-k}.
+\end{equation}
+To carry the initial inverse square root along one segment we sum \(b_n\). Integration of \(1\) and \(z\) against this series requires respectively the sums of \(b_n/(n+1)\) and \(b_n/(n+2)\). The factors \(c\) and \(h\) recover both coordinates of \(\omega\).
+
+Each real and imaginary part is rounded down to a multiple of \(\varepsilon\). Because \(\sum|a_k|_1\le1/4\), the error in each coefficient in \eqref{eq:taylor} is at most \(3\varepsilon\), by induction. Once the last five computed coefficients have norm at most \(4\varepsilon\), the next five exact coefficients each have norm at most \(7\varepsilon/4\). The bound drops by a factor of four for each subsequent block of five. If the iteration reaches its prescribed limit, the binomial majorant
+\(\sum 2^n|b_n|_1\le\sqrt2\) bounds the discarded tail instead. Including all divisions in the two primitives, the error in each of the three local sums is less than \(10(16100+20)\varepsilon<2^{18}\varepsilon\).
+
+For clarity, both the exact and the computed local continuation multiplier have norm less than \(2\). With \(k\le39\), the norm of an exact carried value is at most \(2^k\). If \(E_k\) is the error in the carried value after \(k\) segments, then
+\(E_{k+1}\le2E_k+2^k2^{18}\varepsilon+2\varepsilon\) and \(E_0=0\). Thus \(E_k<2^{70}\varepsilon\). The code checks \(|h|_1\le1\) and \(|c|_1<3\). Substitution in the two primitive updates, followed by summation over at most \(39\) terms, gives error below \(2^{82}\varepsilon\) in each path integral. Forming the two columns of \(\Omega\) and the four \(L_j\)'s costs a factor at most \(6\) in this bound. For the computed matrix \(\widetilde\Omega\) the program checks \(2<\det\widetilde\Omega<3\) and \(\norm{\widetilde\Omega^{-1}}_\infty<3/2\) by integer comparisons. The identity
+\(\Omega^{-1}-\widetilde\Omega^{-1}=\Omega^{-1}(\widetilde\Omega-\Omega)\widetilde\Omega^{-1}\)
+then gives \(\norm{\Omega^{-1}}_\infty<2\) and absolute error less than \(2^{200}\varepsilon\) in every entry of the computed \(A\). This final allowance also covers the four products by \(L_j\).
+
+As an independent numerical check for both curves, we evaluated the real integrals in Magma by \(112\)-point Gauss--Legendre quadrature. Each complete branch interval was split at its midpoint. For a piece from a branch point \(a\) to \(b\) we used \(u=a+(b-a)v^2\), cancelling the factor \(v\) before quadrature. All entries of \(\Omega\) and \(A\) agreed to \(55\) decimal places with a \(400\)-bit run of the Python routine. The error bounds above and in Section~\ref{sec:four} give the precision used in lattice reduction.
+
+\section{Lattice reduction and the finite sieve}\label{sec:sieve}
+
+For \(s\in\{15200,42\}\), put \(q_s=2^s\). Let \(B_s\) be the integral matrix obtained by rounding each entry of \(q_s\widetilde A\) down, where \(\widetilde A\) denotes the computed matrix. The preceding error estimate gives \(|(B_s-q_sA)_{ij}|<2\). Consider the full-rank lattice
+\[
+   \Lambda_s=\{(v,B_sv+q_sw): v\in\Z^4,\ w\in\Z^2\}\subset\R^6.
+\]
+If \(t>(10q_s)^2\), take \(v=n\) and \(w=-m\) in \eqref{eq:small}. Since \(\norm{n}_1\le2N\), the last two coordinates of the resulting vector have absolute value at most \(4N+1\). Its length is less than \(7(N+1)\). It is nonzero because a finite point has nonzero image under the Abel--Jacobi embedding based at \(\infty\).
+
+For an ordered integral basis of \(\Lambda_s\), let \(\Delta_i\) be the determinant of the Gram matrix for the first \(i\) vectors and set \(\Delta_0=1\). Every nonzero lattice vector has length at least \(\min_i\sqrt{\Delta_i/\Delta_{i-1}}\). This follows by projecting onto the Gram--Schmidt direction of its last nonzero coefficient. The program uses floating-point QR decomposition to choose integer row operations, performs those operations exactly on the original basis, and evaluates all six determinants over \(\Z\). The resulting lower bounds and their consequences are
+\[
+\begin{array}{@{}rcrr@{}}
+\toprule
+ s &\text{lower bound for length} & \text{input bound for }N & \text{output bound for }N\\
+\midrule
+ 15200 & 2^{5065} &10^{1501}&461\\
+ 42    & 13170    &461&34\\
+\bottomrule
+\end{array}
+\]
+At each step the length bound exceeds \(7(N+1)\) for the input range. Consequently \(t\le(10q_s)^2\); substituting this bound in \eqref{eq:N} gives the next strict bound for \(N\).
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+We enumerate the slightly larger ball \(\norm{n}_2\le36\). At each prime in the table, \(C\) has good reduction and \(J(\mathbb F_p)\) is cyclic. For an integral point \(Q\), its reduction at \(p\) is affine. Hence \(\sum_j n_j\overline D_j\) must lie in the image of the affine points of \(C(\mathbb F_p)\) in \(J(\mathbb F_p)\). Applying this test successively gives the following counts, with both signs retained.
+\[
+\begin{array}{@{}lrrrrrr@{}}
+\toprule
+ p&7&11&13&19&23&41\\
+ \#J(\mathbb F_p)&107&199&200&548&639&1603\\
+ \text{vectors remaining}&929812&74956&5586&260&28&16\\
+\bottomrule
+\end{array}
+\]
+The Magma script verifies the cyclic coordinates and the sets of allowed residues up to a change of generator. The Python script checks the enumeration. For each surviving pair \(\{n,-n\}\), the reduced Mumford representative has degree one. Its first polynomial is \(T-t\) with \(t\) as follows.
+\[
+\begin{array}{@{}rr@{\qquad\qquad}rr@{}}
+\toprule
+ n^{\mathsf T}&t&n^{\mathsf T}&t\\
+\midrule
+ (1,0,0,0)&-2 &(1,1,1,1)&2\\
+ (0,1,0,0)&-1 &(1,0,2,2)&-7/4\\
+ (0,0,1,0)& 0 &(1,-1,-1,1)&9/4\\
+ (0,0,0,1)& 1 &(0,2,1,2)&1/9\\
+\bottomrule
+\end{array}
+\]
+The three nonintegral abscissae give the six points
+\[
+ \left(-\tfrac74,\pm\tfrac{61}{16}\right),\qquad
+ \left(\tfrac94,\pm\tfrac{101}{16}\right),\qquad
+ \left(\tfrac19,\pm\tfrac{403}{243}\right).
+\]
+Their denominators are supported on \(2\) and \(3\), so all six reduce to affine points at every sieve prime. Together with the ten points above \(-2,-1,0,1,2\), they account for all sixteen surviving vectors in the ball. Changing the sign of a divisor leaves its abscissa fixed. Thus the list contains no integral \(t\ge3\). The five abscissae \(-2,-1,0,1,2\) give \(Y=\pm1\); substituting \(x=t-2\) and \(y=(Y-1)/2\) completes the proof.
+\end{proof}
+
+\section{Four consecutive factors against five}\label{sec:four}
+
+Put \(G(T)=P(T)+1=T^5-5T^3+4T+1\) and let \(C_1\) be the curve
+\(w^2=G(t)\). Jacobson \cite{Jacobson} used this curve and the point
+\((3,-11)\) to illustrate divisor addition. We determine \(C_1(\Z)\)
+using the period basis and
+the reduction argument of Sections~\ref{sec:arch} and~\ref{sec:sieve},
+giving the data particular to \(C_1\) below.
+
+\subsection{The Mordell--Weil group and the two square classes}
+
+Write \(J_1=\operatorname{Jac}(C_1)\), \(D_j=[(j,1)-\infty]\), and
+\(E=[(3,11)-\infty]\). The discriminant of \(G\) is \(38569\).
+Its reduction modulo \(2\) is \(T^5+T^3+1\), which has no linear or
+irreducible quadratic factor over \(\mathbb F_2\). Thus \(G\) is irreducible.
+The certified Magma computation gives
+\[
+ J_1(\Q)=\Z D_{-1}\oplus\Z D_0\oplus\Z D_1,\qquad
+ D_2=-2D_{-1}+D_0+D_1,\qquad E=3D_0+D_1 .
+\]
+The reductions at \(3\) and \(5\) again give trivial torsion. The \(2\)-Selmer group has order \(8\), and points on the curve generate a subgroup of rank three. Here the saturation search goes to multiplicative height \(3\). All \(67\) points found belong to the known subgroup. Both certification flags are true, and the three displayed divisors have determinant of absolute value \(1\) in the resulting basis. The two relations are verified by divisor addition.
+
+The five roots of \(G\) lie, one each, in the five intervals in the proof
+of Lemma~\ref{lem:classes}, as one checks by substitution at the
+endpoints. Let \(\theta\) be one of the roots. The two-descent map takes
+\(D_j\) to \(j-\theta\) modulo squares. In increasing order of the real
+roots, the signs of \(-1-\theta\) are \(+----\), and the signs of both
+\(-\theta\) and \(1-\theta\) are \(+++--\). If \(t\ge3\), all conjugates
+of \(t-\theta\) are positive. Consequently, on writing
+\([Q-\infty]=uD_{-1}+vD_0+zD_1\), we have
+\begin{equation}\label{eq:fourparity}
+ u\equiv0\pmod2,\qquad v\equiv z\pmod2 .
+\end{equation}
+It follows that \(t-\theta=\kappa\xi^2\) with \(\xi\in\Q(\theta)\) and
+\(\kappa\in\{1,\theta(\theta-1)\}\). These are totally positive algebraic
+integers. Each conjugate of \(\theta\) has absolute value less than \(5/2\),
+and each conjugate of \(\kappa\) is less than \(9\). Thus all the field-degree,
+discriminant, regulator and height estimates in the proof of
+Lemma~\ref{lem:initial} apply with \(\alpha=\theta\) and \(x=t\) in
+\cite[Theorem~9.2]{BMSST}. In particular,
+\(\log t<10^{1900}\).
+
+\subsection{Heights and real periods}
+
+Let \(n=(u,v,z)^{\mathsf T}\) and \(N=\norm{n}_2\). On this monic model
+the Kummer coordinates of \([Q-\infty]\) are \((0:1:t:t^2)\).
+The common height comparison above applies with \(c=1\), giving \(h_K-2\le\hhat\le h_K+100\).
+The bit lengths for the three
+generators at the multiple \(128\) are \(9508,6459,12487\); those for
+the pairwise sums in lexicographic order are \(20148,29278,10340\).
+The principal-minor test in the Python script, performed over the rationals, gives
+\(H_{\mathrm{MW}}>\tfrac1{16}I_3\), whence
+\begin{equation}\label{eq:fournorm}
+              N^2\le16(2\log t+100),\qquad N<10^{951}.
+\end{equation}
+
+Take \(\omega=(1,T)^{\mathsf T}\dd T/\sqrt{G(T)}\). The two real ovals
+give the columns of \(\Omega\) as in Section~\ref{sec:arch}. For \(A\) use
+only the three logarithms \(L_{-1},L_0,L_1\), corresponding to the
+chosen basis. In the path starting at \(j=-2,-1,0,1\), use the vertices
+\(j,\ j+i/4,\ j+\sigma/2+i/4,\ j+\sigma/2\), with
+\(\sigma=-1,1,-1,1\), respectively. Each real interval from \(j\) to its
+terminal abscissa crosses just the required branch point.
+The two real connecting paths remain \([-2,-1]\) and \([0,1]\).
+For orientation, the matrices are approximately
+\[
+ \Omega=\begin{pmatrix}2.263826&3.247496\\-2.840402&1.158603\end{pmatrix},
+ \qquad
+ A=\begin{pmatrix}
+ -.309989&.175894&.120079\\-.070724&.240844&-.265146
+ \end{pmatrix}
+\]
+to the displayed precision. Since \(G(T)\ge(4/9)T^5\) for \(T\ge3\),
+the two coordinates of \(2\int_t^\infty\omega\) have absolute value at
+most \(6/\sqrt t\). With the inverse period bound below, there is an
+\(m\in\Z^2\) such that \(\norm{An-m}_\infty<30/\sqrt t\).
+
+For the certified calculation set \(\varepsilon=2^{-10300}\). The six paths
+take \(42,32,32,31,24,15\) segments. Here \(|c|_1<4\) and \(|h|_1\le1\).
+The local sum error from Section~\ref{sec:precision} is below
+\(2^{18}\varepsilon\). Its continuation recurrence gives
+\(E_k\le k\,2^{k+18}\varepsilon<2^{67}\varepsilon\) for \(k\le42\).
+In each primitive update the two terms have total error less than
+\(2^{72}\varepsilon\), using \(|c|_1<4\), the local sum bound and
+\(|1/\sqrt{G(c)}|_1\le 2^k\). Thus each path error is below
+\(2^{80}\varepsilon\). The program checks
+\(11<\det\widetilde\Omega<12\),
+\(\norm{\widetilde\Omega^{-1}}_\infty<1\) and
+\(\max_{j,k}|(\widetilde L_j)_k|<10\).
+The inverse-matrix identity in Section~\ref{sec:precision} gives
+\(\norm{\Omega^{-1}}_\infty<2\) and an error below
+\(2^{200}\varepsilon\) in every entry of \(\widetilde A\).
+
+\subsection{Reduction and the remaining divisors}
+
+Use the lattice of Section~\ref{sec:sieve} in dimension \(3+2\).
+If \(t>(30\cdot2^s)^2\), the vector determined by \(n\) and \(-m\)
+has length less than \(7(N+1)\), since \(\norm n_1\le\sqrt3\,N\) and
+the entrywise rounding error is below \(2\). The exact Gram determinants
+give the following lower bounds for a nonzero vector.
+\[
+\begin{array}{@{}rrrr@{}}
+\toprule
+s&\text{length at least}&\text{input bound for }N&\text{output bound for }N\\
+\midrule
+9500& 2^{3798}&10^{951}&651\\
+48&255743&651&63\\
+\bottomrule
+\end{array}
+\]
+In both rows the lower bound excludes \(t>(30\cdot2^s)^2\).
+The last column follows by inserting this bound for \(t\) into
+\eqref{eq:fournorm}.
+
+Enumerate the ball \(N\le70\) subject to \eqref{eq:fourparity}.
+At each good prime require the reduced divisor to be the image of an
+affine point. The following counts include both signs.
+\[
+\begin{array}{@{}lrrrr@{}}
+\toprule
+p&7&13&19&23\\
+\#J_1(\mathbb F_p)&120&288&360&444\\
+\text{vectors remaining}&38922&2440&136&4\\
+\bottomrule
+\end{array}
+\]
+The four vectors are \(\pm(-2,1,1)\) and \(\pm(0,3,1)\). Their divisors
+are \(\pm D_2\) and \(\pm E\), so the only abscissa at least \(3\) is \(3\).
+For \(t\le-3\) we have \(G(t)<0\). Direct substitution at the remaining
+five integers now gives
+\[
+ C_1(\Z)=\{(j,\pm1):-2\le j\le2,\ j\in\Z\}\ \cup\ \{(3,\pm11)\}.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:four}]
+Set \(t=x+2\) and \(w=y^2+3y+1\). Since \(P_4(y)+1=w^2\), every solution
+gives one of the integral points just listed. The abscissae \(-2,\ldots,2\)
+give \(P_5(x)=0\), forcing \(y\in\{-3,-2,-1,0\}\). The abscissa \(3\)
+gives \(x=1\). For \(w=11\) we obtain \(y=2,-5\), and for \(w=-11\)
+the quadratic in \(y\) has negative discriminant. Each listed pair
+satisfies the original equation.
+\end{proof}
+
+The same integral-point calculation settles \(P_5(x)=y(y+2)\): for
+positive \(x,y\), its unique solution is \((1,10)\), since
+\(P_5(x)+1=(y+1)^2\).
+
+
+\section*{Acknowledgements}
+The author used OpenAI GPT-6 to polish the mathematical English and to develop and test the verification code. The author has checked the manuscript and takes full responsibility for its mathematical content.
+
+\begin{thebibliography}{99}
+
+\bibitem{BST} F. Beukers, T. N. Shorey and R. Tijdeman,
+Irreducibility of polynomials and arithmetic progressions with equal products of terms,
+in \textit{Number Theory in Progress}, vol.~1, de Gruyter, Berlin, 1999, 11--26.
+
+\bibitem{Magma} W. Bosma, J. Cannon and C. Playoust,
+The Magma algebra system. I. The user language,
+\textit{J. Symbolic Comput.} \textbf{24} (1997), 235--265.
+
+\bibitem{BK} D. W. Boyd and H. H. Kisilevsky,
+The Diophantine equation \(u(u+1)(u+2)(u+3)=v(v+1)(v+2)\),
+\textit{Pacific J. Math.} \textbf{40} (1972), 23--32.
+
+\bibitem{BMSST} Y. Bugeaud, M. Mignotte, S. Siksek, M. Stoll and Sz. Tengely,
+Integral points on hyperelliptic curves,
+\textit{Algebra Number Theory} \textbf{2} (2008), 859--885.
+
+\bibitem{Flynn} E. V. Flynn, The group law on the Jacobian of a curve of genus 2,
+\textit{J. Reine Angew. Math.} \textbf{439} (1993), 45--69.
+\href{https://people.maths.ox.ac.uk/flynn/genus2/kummer/duplication}{Explicit duplication quartics}.
+
+\bibitem{GR} H. R. Gallegos-Ruiz, Computing integral points on genus 2 curves estimating hyperelliptic logarithms,
+\textit{Acta Arith.} \textbf{187} (2019), 329--344.
+
+\bibitem{HP} L. Hajdu and \'A. Pint\'er, Combinatorial Diophantine equations,
+\textit{Publ. Math. Debrecen} \textbf{56} (2000), 391--403.
+
+\bibitem{HPTV} L. Hajdu, \'A. Pint\'er, Sz. Tengely and N. Varga,
+Equal values of figurate numbers, \textit{J. Number Theory} \textbf{137} (2014), 130--141.
+
+\bibitem{HT} L. Hajdu and R. Tijdeman, The Diophantine equation \(f(x)=g(y)\) for polynomials with simple rational roots,
+\textit{J. Lond. Math. Soc.} (2) \textbf{108} (2023), 309--339.
+
+\bibitem{Jacobson} M. J. Jacobson, Jr., \textit{Improving ideal arithmetic},
+UNCG Summer School in Computational Number Theory, 2016.
+\href{https://math-sites.uncg.edu/sites/number-theory/summerschool/2016/Jacobson-lecture1.pdf}{Lecture slides}.
+
+\bibitem{MB} R. A. MacLeod and I. Barrodale, On equal products of consecutive integers,
+\textit{Canad. Math. Bull.} \textbf{13} (1970), 255--259.
+
+\bibitem{MS} M. Mignotte and T. N. Shorey,
+The equations \((x+1)\cdots(x+k)=(y+1)\cdots(y+mk)\), \(m=5,6\),
+\textit{Indag. Math.} (N.S.) \textbf{7} (1996), 215--225.
+
+\bibitem{Mordell} L. J. Mordell, On the integer solutions of \(y(y+1)=x(x+1)(x+2)\),
+\textit{Pacific J. Math.} \textbf{13} (1963), 1347--1351.
+
+\bibitem{SS90} N. Saradha and T. N. Shorey, On the ratio of two blocks of consecutive integers,
+\textit{Proc. Indian Acad. Sci. Math. Sci.} \textbf{100} (1990), 107--132.
+
+\bibitem{SS91} N. Saradha and T. N. Shorey,
+The equations \((x+1)\cdots(x+k)=(y+1)\cdots(y+mk)\) with \(m=3,4\),
+\textit{Indag. Math.} (N.S.) \textbf{2} (1991), 489--510.
+
+\bibitem{SST} N. Saradha, T. N. Shorey and R. Tijdeman,
+On arithmetic progressions with equal products,
+\textit{Acta Arith.} \textbf{68} (1994), 89--100.
+
+\bibitem{Stoll} M. Stoll, Implementing 2-descent for Jacobians of hyperelliptic curves,
+\textit{Acta Arith.} \textbf{98} (2001), 245--277.
+
+\bibitem{Tho} Nguyen Xuan Tho, On equal products of consecutive integers,
+\textit{Elem. Math.} \textbf{81} (2026), 119--124.
+
+\bibitem{Yuan} P.-Z. Yuan, On a special Diophantine equation \(a\binom{x}{n}=by^r+c\),
+\textit{Publ. Math. Debrecen} \textbf{44} (1994), 137--143.
+
+\end{thebibliography}
+\end{document}

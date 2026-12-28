@@ -1,0 +1,1 @@
+CHECKDONE k=24 x=[1,10000000] X=[25,20000023] primes 3001..3533 pass=2 survivors=0

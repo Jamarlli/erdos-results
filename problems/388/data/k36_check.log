@@ -1,0 +1,7 @@
+  Q > 0 on [X1, oo): ok
+  Q' > 0 on [X1, oo): ok
+  F > 0 on [X1, oo): ok
+  sigma*S > 0 on [X1, oo): ok
+  mono > 0 on [X1, oo): ok
+k=36: certificate OK. D=1, X1=40000000037, sigma=-1, J=128838, brackets=128835, left-of-X1=2.
+k=36: no integer X >= 40000000037 has F(X) a square; remaining range is x <= 20000000000 (sieve).

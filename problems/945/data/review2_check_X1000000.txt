@@ -1,0 +1,24 @@
+sample trial-division cross-check failures: 0
+r=2 mine=100379 cert=100379
+r=3 mine=198451 cert=198451
+r=4 mine=230020 cert=230020
+r=5 mine=206024 cert=206024
+r=6 mine=140450 cert=140450
+r=7 mine=80768 cert=80768
+r=8 mine=33678 cert=33678
+r=9 mine=8437 cert=8437
+r=10 mine=1638 cert=1638
+r=11 mine=145 cert=145
+r=12 mine=10 cert=10
+histogram MATCHES certificate
+equal-tau pairs checked (h<64): 8105300, failures 0; squarefree pairs 6146313, other pairs 1958987
+H=2 E_H=100379 windows_with_only_non-squarefree_collisions=27988
+H=3 E_H=298830 windows_with_only_non-squarefree_collisions=81783
+H=4 E_H=528850 windows_with_only_non-squarefree_collisions=126193
+H=5 E_H=734874 windows_with_only_non-squarefree_collisions=140654
+H=6 E_H=875324 windows_with_only_non-squarefree_collisions=125647
+H=7 E_H=956092 windows_with_only_non-squarefree_collisions=87448
+H=8 E_H=989770 windows_with_only_non-squarefree_collisions=43200
+H=9 E_H=998207 windows_with_only_non-squarefree_collisions=20862
+H=10 E_H=999845 windows_with_only_non-squarefree_collisions=7391
+REVIEW2 CHECK OK

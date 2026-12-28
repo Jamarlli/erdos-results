@@ -1,0 +1,5 @@
+part 1: pairs of forms checked: 276864 ; systems with beta*D/phi_0(beta*D) checked: 340848 ; failures so far: 0
+part 1 control: systems with beta*D/phi_0(beta*D) > |Delta|/phi(|Delta|): 247544
+part 2: equal-tau pairs checked: 239479 (X=1000000, NR=100000, h<20)
+failures: 0
+CHECK OK

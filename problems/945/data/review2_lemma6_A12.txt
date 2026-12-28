@@ -1,0 +1,4 @@
+pairs of forms: 88992, failures: 0
+systems where beta*D/phi_0(beta*D) > |Delta|/phi(|Delta|) (misquote matters): 76328
+max of [beta*D/phi_0(beta*D)] / [|Delta|/phi(|Delta|)]: 3.7500
+LEMMA6 REVIEW2 OK

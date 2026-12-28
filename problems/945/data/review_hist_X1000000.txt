@@ -1,0 +1,13 @@
+# reviewer histogram X=1000000
+2 100379
+3 198451
+4 230020
+5 206024
+6 140450
+7 80768
+8 33678
+9 8437
+10 1638
+11 145
+12 10
+# reduction identity: 5154702 equal-tau pairs (h<=40), 0 violations

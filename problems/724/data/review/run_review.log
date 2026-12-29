@@ -1,0 +1,37 @@
+== MOLS check
+mols_054_09.txt.gz: OK n=54 m=9 : 9 MOLS of order 54 verified
+mols_072_08.txt.gz: OK n=72 m=8 : 8 MOLS of order 72 verified
+mols_080_10.txt.gz: OK n=80 m=10 : 10 MOLS of order 80 verified
+mols_090_08.txt.gz: OK n=90 m=8 : 8 MOLS of order 90 verified
+mols_096_11.txt.gz: OK n=96 m=11 : 11 MOLS of order 96 verified
+mols_144_14.txt.gz: OK n=144 m=14 : 14 MOLS of order 144 verified
+mols_192_09.txt.gz: OK n=192 m=9 : 9 MOLS of order 192 verified
+mols_288_17.txt.gz: OK n=288 m=17 : 17 MOLS of order 288 verified
+mols_324_11.txt.gz: OK n=324 m=11 : 11 MOLS of order 324 verified
+mols_442_11.txt.gz: OK n=442 m=11 : 11 MOLS of order 442 verified
+== review_check
+# review_check: 119 lines, 0 failures/mismatches
+== tables
+Miller T1 > Handbook at: {14: (3, 4), 18: (3, 5), 35: (5, 6), 48: (8, 10), 54: (5, 8), 63: (6, 8), 96: (7, 10), 108: (6, 9), 486: (6, 8)}
+Miller T1 < Handbook at: {}
+== compare
+closure of Handbook-2007 inputs exceeds Handbook at 0 orders: []
+n new tier | closure2019 closure2024 closure2026
+3140 9 2 | 8 8 9 tier2-not-reached-by-PC1C2-2024
+lines with flags: 1
+orders n>=500 where 2026 closure (P,C1,C2) beats 2024 closure: 117
+== V(m,t)
+n=932 claimed 8: V(18,49) in GF(883) would give N(n)>=18 (N(49)>=48)
+n=1038 claimed 10: V(16,61) in GF(977) would give N(n)>=16 (N(61)>=60)
+n=1240 claimed 8: V(20,59) in GF(1181) would give N(n)>=20 (N(59)>=58)
+n=1606 claimed 9: V(14,107) in GF(1499) would give N(n)>=14 (N(107)>=106)
+n=1650 claimed 8: V(16,97) in GF(1553) would give N(n)>=16 (N(97)>=96)
+n=1702 claimed 9: V(20,81) in GF(1621) would give N(n)>=20 (N(81)>=80)
+n=1834 claimed 10: V(38,47) in GF(1787) would give N(n)>=38 (N(47)>=46)
+n=1844 claimed 10: V(18,97) in GF(1747) would give N(n)>=18 (N(97)>=96)
+n=2302 claimed 10: V(38,59) in GF(2243) would give N(n)>=38 (N(59)>=58)
+n=2628 claimed 9: V(36,71) in GF(2557) would give N(n)>=36 (N(71)>=70)
+n=3140 claimed 9: V(42,73) in GF(3067) would give N(n)>=42 (N(73)>=72)
+n=3284 claimed 10: V(48,67) in GF(3217) would give N(n)>=48 (N(67)>=66)
+n=5524 claimed 11: V(20,263) in GF(5261) would give N(n)>=20 (N(263)>=262)
+V(m,t) candidate threats: 13

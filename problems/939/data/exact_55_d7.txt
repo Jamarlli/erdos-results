@@ -1,0 +1,17 @@
+== exact 55 d=7 (9 shapes) lun 28 dic 2026 02:05:25 CET
+TIMEOUT/FAIL 55 7 0
+55 7 1 -2 (((0, 0), (7,)), ((0, 1), (6,)), ((1, 1), (5,)), ((2, 0), (5,))) SOLUTIONS
+    NONDEGENERATE {t1: 1, t2: 1, t3: 1}
+55 7 2 -2 (((0, 0), (7,)), ((0, 2), (5,)), ((0, 2), (5,)), ((2, 0), (5,))) SOLUTIONS
+    POSDIM-degenerate {t1: t2}
+TIMEOUT/FAIL 55 7 3
+TIMEOUT/FAIL 55 7 4
+55 7 5 -2 (((0, 1), (6,)), ((0, 1), (6,)), ((2, 0), (5,)), ((2, 0), (5,))) SOLUTIONS
+    POSDIM-degenerate {t1: 1}
+    POSDIM-degenerate {t2: t3}
+TIMEOUT/FAIL 55 7 6
+55 7 7 -2 (((0, 1), (6,)), ((0, 2), (5,)), ((2, 0), (5,)), ((2, 0), (5,))) SOLUTIONS
+    POSDIM-degenerate {t2: t3}
+55 7 8 -2 (((0, 2), (5,)), ((0, 2), (5,)), ((2, 0), (5,)), ((2, 0), (5,))) SOLUTIONS
+    POSDIM-degenerate {t1: 1}
+    POSDIM-degenerate {t2: t3}

@@ -1,0 +1,7 @@
+N=5 d=5 (2-torsion ext=False): primes 61..260, total special t found 38, primes with mismatch 0, split t not covered by tau-map 0
+N=6 d=6 (2-torsion ext=True): primes 61..160, total special t found 38, primes with mismatch 0, split t not covered by tau-map 0
+N=7 d=7 (2-torsion ext=False): primes 61..160, total special t found 0, primes with mismatch 0, split t not covered by tau-map 0
+N=4 d=8 (2-torsion ext=True): primes 61..160, total special t found 30, primes with mismatch 0, split t not covered by tau-map 0
+N=9 d=9 (2-torsion ext=False): primes 61..160, total special t found 0, primes with mismatch 0, split t not covered by tau-map 0
+N=8 d=8 (2-torsion ext=True): primes 61..160, total special t found 20, primes with mismatch 0, split t not covered by tau-map 0
+ALLDONE

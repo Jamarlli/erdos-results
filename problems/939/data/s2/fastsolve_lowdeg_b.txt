@@ -1,0 +1,27 @@
+none 9 V4 d=10 act0 dim=0 D=2 orb=0.00  |H|=1:g5,g5 0
+none 10 V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g6,g4 0
+HIT  11 V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g7,g3 3
+     real-irrational dmin=1.38e-01 s3=9.69e-02 zs=[-0.628629-0.777705j  0.137729+0.99047j ] kap=[ 1.+0.j -1.-0.j -1.-0.j  1.+0.j]
+HIT  12 V4 d=10 act1 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5 10
+     few-distinguished(0) quad-inv: RATIONAL? dmin=5.77e-01 s3=4.48e-01 zs=[0.317837+0.j       0.57735 -0.816497j] kap=[ 1.     +0.j       1.     +0.j      -0.00324+0.05046j  0.00324-0.05046j]
+HIT  13 V4 d=10 act2 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5 5
+     few-distinguished(0) quad-inv: RATIONAL? dmin=5.77e-01 s3=3.61e-01 zs=[ 0.517638+0.j       -0.      -1.931852j] kap=[ 1.     +0.j -1.     +0.j  0.00138-0.j -0.00138+0.j]
+     few-distinguished(0) quad-inv: RATIONAL? dmin=5.77e-01 s3=3.61e-01 zs=[-0.517638+0.j       -0.      +0.517638j] kap=[ 1.+0.j -1.-0.j -1.-0.j  1.+0.j]
+HIT  14 V4 d=10 act3 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5 2
+     few-distinguished(0) quad-inv: RATIONAL? dmin=5.77e-01 s3=4.48e-01 zs=[-0.816497-0.57735j  -0.      -0.317837j] kap=[ 0.05056+0.j       0.05056-0.j      -0.99794+0.06415j -0.99794+0.06415j]
+HIT  15 V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s0^1,s1^1,g5 8
+     few-distinguished(0) dmin=2.54e-01 s3=4.75e-01 zs=[-0.262064+0.j        0.566317-0.824188j] kap=[ 1.     +0.j      -1.     +0.j       0.00691-0.05224j -0.00691+0.05224j]
+     few-distinguished(0) dmin=2.32e-02 s3=3.41e-01 zs=[0.664945-0.j 1.430643+0.j] kap=[ 1.     +0.j -1.     -0.j -0.02357+0.j  0.02357-0.j]
+     few-distinguished(0) dmin=2.32e-02 s3=3.41e-01 zs=[-1.503884-0.j -0.698986+0.j] kap=[ 0.00883+0.j -0.00883+0.j -1.     -0.j  1.     +0.j]
+HIT  16 V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6 5
+     few-distinguished(0) dmin=2.54e-01 s3=5.05e-01 zs=[-0.310449+0.j        0.490445+0.871472j] kap=[ 1.     +0.j       1.     -0.j      -0.00288-0.04363j  0.00288+0.04363j]
+HIT  17 V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s1^1,s2^1,g5 13
+     few-distinguished(0) dmin=2.32e-02 s3=4.60e-01 zs=[0.201241-0.j 5.644214+0.j] kap=[ 1.+0.j -1.+0.j  0.-0.j -0.+0.j]
+     few-distinguished(0) dmin=4.77e-05 s3=4.42e-07 zs=[1.09e-04-2.8e-05j 6.30e-05-1.6e-05j] kap=[ 1.0e+00+0.j      -1.0e+00+0.j       6.6e-04-0.00017j -6.6e-04+0.00017j]
+     few-distinguished(0) dmin=2.32e-02 s3=4.60e-01 zs=[-0.201241-0.j -0.177173-0.j] kap=[ 1.     +0.j -1.     +0.j -0.37394+0.j  0.37394-0.j]
+     few-distinguished(0) dmin=3.25e-05 s3=2.05e-07 zs=[-4.1e-05-6.5e-05j  2.4e-05+3.8e-05j] kap=[ 1.0e+00+0.j      -1.0e+00+0.j      -2.4e-04-0.00039j  2.4e-04+0.00039j]
+     few-distinguished(0) dmin=2.54e-01 s3=2.60e-01 zs=[0.584706-0.j       0.      -0.526195j] kap=[ 1.     +0.j -1.     -0.j  0.97359+0.j -0.97359-0.j]
+     few-distinguished(0) dmin=2.54e-01 s3=2.60e-01 zs=[0.584706-0.j       0.      -1.900438j] kap=[ 1.     +0.j -1.     -0.j -0.00158-0.j  0.00158+0.j]
+HIT  18 V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6 7
+     few-distinguished(0) dmin=2.54e-01 s3=2.60e-01 zs=[ 0.526195+0.j       -0.      +1.710261j] kap=[ 1.+0.j      -1.-0.j      -0.-0.00164j  0.+0.00164j]
+     few-distinguished(0) dmin=2.54e-01 s3=2.60e-01 zs=[-0.526195+0.j       -0.      +0.584706j] kap=[ 0.97359+0.j -0.97359+0.j  0.     +1.j -0.     -1.j]

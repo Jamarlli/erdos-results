@@ -1,0 +1,12 @@
+type (1,4,2,3): deg_c1 Ra, Rb = 17, 15  common factor deg_c1 0
+  elimination polynomial degree 475
+    factor deg 1 (mult 8): b + 2   real roots: 1
+    factor deg 1 (mult 3): 2*b - 1   real roots: 1
+    factor deg 2 (mult 30): b^2 - b - 1   real roots: 2
+    factor deg 2 (mult 4): b^2 + 4*b - 1   real roots: 2
+    factor deg 6 (mult 2): ...   real roots: 2
+    factor deg 216 (mult 1): ...   real roots: 42
+
+real	1m24,411s
+user	0m10,425s
+sys	0m0,220s

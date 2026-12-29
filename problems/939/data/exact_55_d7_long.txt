@@ -1,0 +1,7 @@
+TIMEOUT/FAIL 55 7 0
+55 7 3 -2 (((0, 0), (7,)), ((0, 2), (5,)), ((1, 1), (5,)), ((2, 0), (5,))) SOLUTIONS
+    degenerate {t1: 1, t2: 1, t3: 1}
+55 7 4 -2 (((0, 1), (6,)), ((0, 1), (6,)), ((1, 0), (6,)), ((2, 0), (5,))) SOLUTIONS
+    POSDIM-degenerate {t1: 1}
+TIMEOUT/FAIL 55 7 6
+BATCH2 DONE lun 28 dic 2026 04:08:14 CET

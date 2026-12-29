@@ -1,0 +1,6 @@
+p=61 N=4: curves with exact order-N point at (0,0): 59, from family: 59, missed: 0
+p=61 N=5: curves with exact order-N point at (0,0): 58, from family: 58, missed: 0
+p=61 N=6: curves with exact order-N point at (0,0): 58, from family: 58, missed: 0
+p=61 N=7: curves with exact order-N point at (0,0): 59, from family: 59, missed: 0
+p=61 N=8: curves with exact order-N point at (0,0): 58, from family: 58, missed: 0
+p=61 N=9: curves with exact order-N point at (0,0): 57, from family: 57, missed: 0

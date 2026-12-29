@@ -1,0 +1,12 @@
+REFINE 12 103 16 none []
+REFINE 12 103 37 none []
+REFINE 12 103 73 none []
+REFINE 12 103 99 none []
+REFINE kk1 103 3 none []
+REFINE kk1 103 16 none []
+REFINE kk1 103 73 none []
+REFINE kk1 103 99 none []
+# p = 101 (console run of referee_d10_refine.py, same code):
+REFINE kk1 101: genuine b = 22, 78 ; spurious (gcd-of-resultants artefacts, no solution) b = 51, 57, 82, 84, 85
+REFINE kk2 101: genuine b = 22, 78 ; spurious b = 10, 14
+REFINE 12  101: genuine b = 15, 23, 43, 54, 74, 79 ; spurious b = 84

@@ -1,0 +1,5 @@
+b = 3: minimal model [0, 1, 1, 2, 4]  j = 20480/243  conductor 75  torsion [5]  L(E,1) = 0.627235  analytic rank 0  ellrank bounds [0, 0]
+b = -1/3: minimal model [0, 1, 1, 2, 4]  j = 20480/243  conductor 75  torsion [5]  L(E,1) = 0.627235  analytic rank 0  ellrank bounds [0, 0]
+b = -2: minimal model [1, 1, 1, -3, 1]  j = -121945/32  conductor 50  torsion [5]  L(E,1) = 0.956811  analytic rank 0  ellrank bounds [0, 0]
+b = 1/2: minimal model [1, 1, 1, -3, 1]  j = -121945/32  conductor 50  torsion [5]  L(E,1) = 0.956811  analytic rank 0  ellrank bounds [0, 0]
+2c^3-10c^2+10c-5 irreducible over Q: True  rational roots: []~

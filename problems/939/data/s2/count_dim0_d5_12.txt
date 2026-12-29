@@ -1,0 +1,22 @@
+== C2 d=5 : 0 shapes with dim >= 0  (t=8s)
+== C2 d=6 : 5 shapes with dim >= 0  (t=25s)
+    C2 d=6 act0 dim=0 D=3 orb=1.60  |H|=1:g6 | |H|=1:g5,g1
+    C2 d=6 act0 dim=0 D=3 orb=2.00  |H|=1:g6 | |H|=1:g3,g3
+    C2 d=6 act0 dim=0 D=3 orb=1.60  |H|=1:g5,g1 | |H|=1:g6
+    C2 d=6 act0 dim=0 D=3 orb=2.00  |H|=1:g3,g3 | |H|=1:g6
+    C2 d=6 act1 dim=0 D=4 orb=2.00  |H|=2:g3 | |H|=2:g3 | |H|=1:g6
+== C2 d=7 : 0 shapes with dim >= 0  (t=30s)
+== C2 d=8 : 1 shapes with dim >= 0  (t=51s)
+    C2 d=8 act0 dim=0 D=4 orb=2.00  |H|=1:g5,g3 | |H|=1:g5,g3
+== C2 d=9 : 0 shapes with dim >= 0  (t=51s)
+== C2 d=10 : 0 shapes with dim >= 0  (t=60s)
+== C2 d=11 : 0 shapes with dim >= 0  (t=64s)
+== C2 d=12 : 0 shapes with dim >= 0  (t=97s)
+Traceback (most recent call last):
+  File "code/s2/count_all.py", line 8, in <module>
+    setup, shl = shape_list(G, d, dimmin, maxfree=5)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/s2/symcurves.py", line 395, in shape_list
+    Dmin = min(D for D in Dpos if D > 0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty

@@ -1,0 +1,47 @@
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    C2 d=6 act0 dim=0 D=3 orb=1.60  |H|=1:g5,g1 | |H|=1:g6
+    C2 d=6 act0 dim=0 D=3 orb=1.60  |H|=1:g6 | |H|=1:g5,g1
+    C2 d=6 act0 dim=0 D=3 orb=2.00  |H|=1:g3,g3 | |H|=1:g6
+    C2 d=6 act0 dim=0 D=3 orb=2.00  |H|=1:g6 | |H|=1:g3,g3
+    C2 d=6 act1 dim=0 D=4 orb=2.00  |H|=2:g3 | |H|=2:g3 | |H|=1:g6
+    C2 d=8 act0 dim=0 D=4 orb=2.00  |H|=1:g5,g3 | |H|=1:g5,g3
+    Dmin = min(D for D in Dpos if D > 0)
+    setup, shl = shape_list(G, d, dimmin, maxfree=5)
+    V4 d=10 act0 dim=0 D=2 orb=0.00  |H|=1:g5,g5
+    V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g6,g4
+    V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g7,g3
+    V4 d=10 act1 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+    V4 d=10 act2 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+    V4 d=10 act3 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+    V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s0^1,s1^1,g5
+    V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6
+    V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s1^1,s2^1,g5
+    V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6
+    V4 d=12 act3 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s1^1,s2^1,g5
+    V4 d=12 act3 dim=0 D=3 orb=1.60  |H|=2:s0^1,s1^1,g5 | |H|=2:g6
+    V4 d=14 act0 dim=0 D=3 orb=2.00  |H|=1:g5,g5,g4
+    V4 d=14 act0 dim=0 D=3 orb=2.00  |H|=1:g6,g5,g3
+    V4 d=6 act0 dim=0 D=1 orb=0.00  |H|=1:g6
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s0^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s1^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s2^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s3^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s4^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s5^1,g5
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s0^6
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:s2^6 | |H|=2:g3
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:s3^6 | |H|=2:g3
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s2^6
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:s2^6 | |H|=2:g3
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:s3^6 | |H|=2:g3
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s2^6
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:s0^6 | |H|=2:g3
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:s1^6 | |H|=2:g3
+    V4 d=8 act0 dim=0 D=2 orb=2.00  |H|=1:g5,g3
+    S3 d=10 act0 dim=0 D=2 orb=0.00  |H|=2:g5 | |H|=6:s0^5
+    D4 d=10 act0 dim=0 D=1 orb=0.00  |H|=2:g5
+    D4 d=10 act1 dim=0 D=1 orb=0.00  |H|=2:g5

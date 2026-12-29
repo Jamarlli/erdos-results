@@ -1,0 +1,9 @@
+== exact 333 d=6 (3 shapes) lun 28 dic 2026 02:33:38 CET
+333 6 0 -1 (((0, 0, 0), (6,)), ((0, 0, 0), (6,)), ((0, 0, 0), (6,)), ((2, 2, 2), ())) SOLUTIONS
+    POSDIM-degenerate {t0: t1}
+    POSDIM-degenerate {t0: t2}
+    POSDIM-degenerate {t1: t2}
+333 6 1 -2 (((0, 0, 0), (6,)), ((0, 0, 0), (6,)), ((0, 2, 4), ()), ((2, 2, 2), ())) SOLUTIONS
+    POSDIM-degenerate {t0: t1}
+333 6 2 -2 (((0, 0, 0), (6,)), ((0, 0, 0), (6,)), ((0, 3, 3), ()), ((2, 2, 2), ())) SOLUTIONS
+    POSDIM-degenerate {t0: t1}

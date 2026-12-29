@@ -1,0 +1,35 @@
+30a1 model, E(Q) = Z/6 = {kP}; configuration 6(P),6(2P),6(4P),6(5P), relation [-1,8,-8,1]:
+  R = [0]:  vector [-1, 8, -8, 1]  sum 0
+      [matrix(0,2), Mat([2, 3]), Mat([2, 3]), matrix(0,2)]  ["5-full", "not 5-full", "not 5-full", "5-full"]
+  R = [0, 0]:  vector [0, 1, -9, 8]  sum 0
+      [0, matrix(0,2), Mat([3, 2]), Mat([2, 3])]  ["zero", "5-full", "not 5-full", "not 5-full"]
+  R = [-3/16, 3/64]:  vector [-1, 0, -8, 9]  sum 0
+      [matrix(0,2), 0, Mat([2, 3]), Mat([3, 2])]  ["5-full", "zero", "not 5-full", "not 5-full"]
+  R = [-1/4, 1/16]:  vector [-8, 1, -1, 8]  sum 0
+      [Mat([2, 3]), matrix(0,2), matrix(0,2), Mat([2, 3])]  ["not 5-full", "5-full", "5-full", "not 5-full"]
+  R = [-3/16, 0]:  vector [-9, 8, 0, 1]  sum 0
+      [Mat([3, 2]), Mat([2, 3]), 0, matrix(0,2)]  ["not 5-full", "not 5-full", "zero", "5-full"]
+  R = [0, -3/16]:  vector [-8, 9, -1, 0]  sum 0
+      [Mat([2, 3]), Mat([3, 2]), matrix(0,2), 0]  ["not 5-full", "not 5-full", "5-full", "zero"]
+configuration 6(O),6(P),6(3P),6(4P), relation [-9,512,-4608,4096]:
+  R = [0]:  vector [0, 1, -9, 8]  sum 0
+      [0, matrix(0,2), Mat([3, 2]), Mat([2, 3])]  ["zero", "5-full", "not 5-full", "not 5-full"]
+  R = [0, 0]:  vector [-1, 0, -8, 9]  sum 0
+      [matrix(0,2), 0, Mat([2, 3]), Mat([3, 2])]  ["5-full", "zero", "not 5-full", "not 5-full"]
+  R = [-3/16, 3/64]:  vector [-8, 1, -1, 8]  sum 0
+      [Mat([2, 3]), matrix(0,2), matrix(0,2), Mat([2, 3])]  ["not 5-full", "5-full", "5-full", "not 5-full"]
+  R = [-1/4, 1/16]:  vector [-9, 8, 0, 1]  sum 0
+      [Mat([3, 2]), Mat([2, 3]), 0, matrix(0,2)]  ["not 5-full", "not 5-full", "zero", "5-full"]
+  R = [-3/16, 0]:  vector [-8, 9, -1, 0]  sum 0
+      [Mat([2, 3]), Mat([3, 2]), matrix(0,2), 0]  ["not 5-full", "not 5-full", "5-full", "zero"]
+  R = [0, -3/16]:  vector [-1, 8, -8, 1]  sum 0
+      [matrix(0,2), Mat([2, 3]), Mat([2, 3]), matrix(0,2)]  ["5-full", "not 5-full", "not 5-full", "5-full"]
+conductor-56 model, E(Q) = Z/4; configuration 8(O),8(P),8(2P),8(3P), relation [-1,8,-16,8]:
+  R = [0]:  vector [0, 1, -2, 1]  sum 0
+      [0, matrix(0,2), Mat([2, 1]), matrix(0,2)]  ["zero", "5-full", "not 5-full", "5-full"]
+  R = [0, 0]:  vector [-1, 0, -1, 2]  sum 0
+      [matrix(0,2), 0, matrix(0,2), Mat([2, 1])]  ["5-full", "zero", "5-full", "not 5-full"]
+  R = [-1/2, 0]:  vector [-2, 1, 0, 1]  sum 0
+      [Mat([2, 1]), matrix(0,2), 0, matrix(0,2)]  ["not 5-full", "5-full", "zero", "5-full"]
+  R = [0, -1/2]:  vector [-1, 2, -1, 0]  sum 0
+      [matrix(0,2), Mat([2, 1]), matrix(0,2), 0]  ["5-full", "not 5-full", "5-full", "zero"]

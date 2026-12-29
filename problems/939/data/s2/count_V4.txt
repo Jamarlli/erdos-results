@@ -1,0 +1,44 @@
+== V4 d=5 : 0 shapes with dim >= 0  (t=3s)
+== V4 d=6 : 19 shapes with dim >= 0  (t=13s)
+    V4 d=6 act0 dim=0 D=1 orb=0.00  |H|=1:g6
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s5^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s4^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s3^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s2^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s1^1,g5
+    V4 d=6 act0 dim=0 D=1 orb=1.60  |H|=1:s0^1,g5
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s0^6
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:s3^6 | |H|=2:g3
+    V4 d=6 act1 dim=0 D=2 orb=2.00  |H|=2:s2^6 | |H|=2:g3
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s2^6
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:s3^6 | |H|=2:g3
+    V4 d=6 act2 dim=0 D=2 orb=2.00  |H|=2:s2^6 | |H|=2:g3
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s2^6
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:g3 | |H|=2:s1^6
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:s1^6 | |H|=2:g3
+    V4 d=6 act3 dim=0 D=2 orb=2.00  |H|=2:s0^6 | |H|=2:g3
+== V4 d=7 : 0 shapes with dim >= 0  (t=13s)
+== V4 d=8 : 1 shapes with dim >= 0  (t=63s)
+    V4 d=8 act0 dim=0 D=2 orb=2.00  |H|=1:g5,g3
+== V4 d=9 : 0 shapes with dim >= 0  (t=66s)
+== V4 d=10 : 6 shapes with dim >= 0  (t=186s)
+    V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g7,g3
+    V4 d=10 act0 dim=0 D=2 orb=2.00  |H|=1:g6,g4
+    V4 d=10 act0 dim=0 D=2 orb=0.00  |H|=1:g5,g5
+    V4 d=10 act1 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+    V4 d=10 act2 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+    V4 d=10 act3 dim=0 D=3 orb=0.00  |H|=2:g5 | |H|=2:g5
+== V4 d=11 : 0 shapes with dim >= 0  (t=186s)
+== V4 d=12 : 6 shapes with dim >= 0  (t=234s)
+    V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s0^1,s1^1,g5
+    V4 d=12 act1 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6
+    V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s1^1,s2^1,g5
+    V4 d=12 act2 dim=0 D=3 orb=1.60  |H|=2:s2^1,s3^1,g5 | |H|=2:g6
+    V4 d=12 act3 dim=0 D=3 orb=1.60  |H|=2:g6 | |H|=2:s1^1,s2^1,g5
+    V4 d=12 act3 dim=0 D=3 orb=1.60  |H|=2:s0^1,s1^1,g5 | |H|=2:g6
+== V4 d=13 : 0 shapes with dim >= 0  (t=234s)
+== V4 d=14 : 2 shapes with dim >= 0  (t=438s)
+    V4 d=14 act0 dim=0 D=3 orb=2.00  |H|=1:g6,g5,g3
+    V4 d=14 act0 dim=0 D=3 orb=2.00  |H|=1:g5,g5,g4

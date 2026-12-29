@@ -1,0 +1,3 @@
+# fresh build (gcc -O2 code/indep2.c -lm), QUIET=1 ./indep2 15 5 o, run 2026-12-29 under herramientas/calc.sh
+indep n=15 k=5 mode=odd relations=62790 subsets=5005
+DONE indep n=15 k=5 mode=odd nodes=1053398 leaves=0 dead: odd=64698 excl=219401 subset=275814 empty=0 time=369.9s

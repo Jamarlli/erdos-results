@@ -1,0 +1,4 @@
+my leaves: 169 by number of rays: {1: 156, 2: 13}
+listed isolated rays 148 missing from my leaves 0
+listed families 13 missing from my leaves 0
+my rays 156 of which isolated 148 | my 2-dim leaves 13 | problems 0

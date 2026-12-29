@@ -1,0 +1,33 @@
+CONFIG ((1, -1, 1, 0), (1, -1, 0, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 291
+   flat basis [(-13, 3, 1, 7)]
+   flat basis [(17, 3, 1, 7)]
+   flat basis [(-19, 3, 1, 7)]
+CONFIG ((1, -1, 1, 0), (0, 1, -1, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 365
+   flat basis [(-21, -9, -5, -3)]
+   flat basis [(-15, -9, -5, -3)]
+   flat basis [(13, -9, -5, -3)]
+CONFIG ((1, -1, -1, 0), (1, -1, 0, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 325
+   flat basis [(-6, -2, 1, 0), (-5, -1, 0, 1)]
+   flat basis [(-3, -2, 1, 0), (-4, -1, 0, 1)]
+   flat basis [(4, -2, 1, 0), (3, -1, 0, 1)]
+CONFIG ((1, -1, -1, 0), (1, -1, 0, -1), (0, 1, -1, -1)) odd-realizable leaf flats: 379
+   flat basis [(13, 3, -5, 1)]
+   flat basis [(19, 3, -5, 1)]
+   flat basis [(-11, 3, -5, 1)]
+CONFIG ((1, -1, -1, 0), (1, 0, 1, -1), (0, 1, -1, -1)) odd-realizable leaf flats: 346
+   flat basis [(15, 3, 1, 7)]
+   flat basis [(21, 3, 1, 7)]
+   flat basis [(-15, 3, 1, 7)]
+CONFIG ((1, -1, -1, 0), (0, 1, -1, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 560
+   flat basis [(-6, -2, 1, 0), (3, 1, 0, 1)]
+   flat basis [(-17, -5, 3, 1)]
+   flat basis [(-13, -9, 1, -7)]
+CONFIG ((1, -1, 0, -1), (0, 1, -1, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 507
+   flat basis [(17, 3, -5, 1)]
+   flat basis [(15, 3, -5, 1)]
+   flat basis [(21, 3, -5, 1)]
+CONFIG ((0, 1, 1, -1), (0, 1, -1, 1), (0, 1, -1, -1)) odd-realizable leaf flats: 526
+   flat basis [(-13, -7, 3, 1)]
+   flat basis [(-15, -7, 3, 1)]
+   flat basis [(13, -7, 3, 1)]
+extra=3 configurations 560 canonical 8 with odd-realizable leaf: 8

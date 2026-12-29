@@ -1,0 +1,1 @@
+DONE NTOT=14 nodes=200001 leaves=0 deadbad=0 deadarith=0 time=251.6s (TRUNCATED)

@@ -1,0 +1,1 @@
+DONE n=15 k=5 mode=odd nodes=3001 leaves=0 maxdepth=13 ddcalls=3000 maxrays=15 time=4.3s (TRUNCATED)

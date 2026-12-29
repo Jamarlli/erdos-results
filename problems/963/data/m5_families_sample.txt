@@ -1,0 +1,13 @@
+family [1, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23] [0, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 0
+family [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] | odd points sampled 121 (special 17 ) | max |E| where |C| >= 9: 10
+family [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6] [1, 1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 10
+family [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 7] [1, 1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 10
+family [1, 1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 13, 15] [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 7] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 9
+family [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [1, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 0
+family [0, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] [1, 1, 3, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 0
+family [1, 1, 3, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21] [0, 1, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 0
+family [0, 1, 1, 2, 2, 3, 3, 4, 5, 6, 7, 8, 9] [1, 1, 3, 3, 5, 5, 7, 7, 9, 11, 13, 15, 17] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 8
+family [1, 1, 3, 3, 5, 5, 7, 9, 11, 13, 15, 17, 19] [0, 1, 1, 2, 2, 3, 3, 4, 5, 6, 7, 8, 9] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 0
+family [0, 1, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10] [1, 1, 3, 3, 5, 5, 7, 9, 11, 13, 15, 17, 19] | odd points sampled 121 (special 2 ) | max |E| where |C| >= 9: 8
+family [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 6, 7, 8] [1, 1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 13, 15] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 8
+family [1, 1, 3, 3, 5, 5, 7, 7, 9, 11, 13, 15, 17] [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 6, 7, 8] | odd points sampled 121 (special 4 ) | max |E| where |C| >= 9: 9

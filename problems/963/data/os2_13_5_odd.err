@@ -1,0 +1,24 @@
+n=13 k=5 mode=odd relations=22022 subsets=1716 early=1 rev=1 oddcheck=1 excl=1 split=0/1
+nodes 65536 leaves 61 depth 9 rays 4 maxd 12  30s
+nodes 131072 leaves 82 depth 9 rays 4 maxd 12  59s
+nodes 196608 leaves 95 depth 7 rays 8 maxd 12  90s
+nodes 262144 leaves 99 depth 10 rays 4 maxd 12  118s
+nodes 327680 leaves 103 depth 6 rays 12 maxd 12  149s
+nodes 393216 leaves 114 depth 9 rays 4 maxd 12  180s
+nodes 458752 leaves 114 depth 10 rays 4 maxd 12  213s
+nodes 524288 leaves 120 depth 6 rays 11 maxd 12  247s
+nodes 589824 leaves 137 depth 12 rays 1 maxd 12  277s
+nodes 655360 leaves 147 depth 6 rays 7 maxd 12  309s
+nodes 720896 leaves 150 depth 9 rays 5 maxd 12  341s
+nodes 786432 leaves 160 depth 7 rays 6 maxd 12  372s
+nodes 851968 leaves 162 depth 9 rays 4 maxd 12  403s
+nodes 917504 leaves 162 depth 9 rays 4 maxd 12  434s
+nodes 983040 leaves 165 depth 9 rays 4 maxd 12  464s
+nodes 1048576 leaves 167 depth 4 rays 15 maxd 12  496s
+nodes 1114112 leaves 168 depth 8 rays 5 maxd 12  528s
+nodes 1179648 leaves 168 depth 5 rays 14 maxd 12  548s
+nodes 1245184 leaves 168 depth 7 rays 6 maxd 12  567s
+nodes 1310720 leaves 168 depth 8 rays 5 maxd 12  587s
+nodes 1376256 leaves 168 depth 6 rays 11 maxd 12  609s
+nodes 1441792 leaves 168 depth 7 rays 12 maxd 12  631s
+odd-pruned 83854 excl-pruned 285578; status evaluations full 962467436 (665.7/node; re-evaluations of ancestor-viable 962445414) vanish 94259198 (65.2/node) slowpath 0

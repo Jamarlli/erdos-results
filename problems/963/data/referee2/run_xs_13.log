@@ -1,0 +1,3 @@
+chunk: END xsearch n=13 k=5 mode=odd nodes=1158208 leaves=169 dead gap=0 excl=285933 odd=40812 subset=285552 cpu=560.6s STOPPED state=16,4,8,11,2,7,3,0,0
+chunk: END xsearch n=13 k=5 mode=odd nodes=305974 leaves=0 dead gap=0 excl=67124 odd=8606 subset=83441 cpu=170.5s state=DONE
+DONE

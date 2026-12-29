@@ -1,0 +1,5 @@
+7 4 o STOP=9: chunks=38, chunked == unchunked (40 leaves)
+7 4 o STOP=23: chunks=11, chunked == unchunked (40 leaves)
+6 3 a STOP=7: chunks=8, chunked == unchunked (8 leaves)
+8 4 o STOP=13: chunks=12, chunked == unchunked (0 leaves)
+7 3 a STOP=11: chunks=4, chunked == unchunked (0 leaves)

@@ -1,0 +1,2 @@
+rsearch n=14 k=4 all relations=14378 subsets=2002
+END rsearch n=14 k=4 all nodes=65302 leaves=0 dead odd=0 excl=8355 subset=19398 cpu=73.0s

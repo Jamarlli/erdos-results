@@ -1,0 +1,2 @@
+n=13 k=4 mode=all relations=9438 subsets=1287 early=1 rev=1 oddcheck=0 excl=1 split=0/1
+odd-pruned 0 excl-pruned 4778; status evaluations full 9154468 (219.2/node; re-evaluations of ancestor-viable 9145030) vanish 1541034 (36.9/node) slowpath 0

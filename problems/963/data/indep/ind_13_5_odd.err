@@ -1,0 +1,22 @@
+indep n=13 k=5 mode=odd relations=22022 subsets=1716
+root: 42 children
+nodes 65536 leaves 63 depth 11 rays 2
+nodes 131072 leaves 82 depth 9 rays 8
+nodes 196608 leaves 95 depth 8 rays 5
+nodes 262144 leaves 102 depth 6 rays 7
+nodes 327680 leaves 111 depth 9 rays 4
+nodes 393216 leaves 114 depth 9 rays 4
+nodes 458752 leaves 120 depth 8 rays 5
+nodes 524288 leaves 135 depth 5 rays 8
+nodes 589824 leaves 147 depth 6 rays 9
+nodes 655360 leaves 150 depth 7 rays 8
+nodes 720896 leaves 160 depth 7 rays 9
+nodes 786432 leaves 162 depth 6 rays 7
+nodes 851968 leaves 163 depth 9 rays 4
+nodes 917504 leaves 167 depth 9 rays 6
+nodes 983040 leaves 169 depth 9 rays 4
+nodes 1048576 leaves 169 depth 7 rays 10
+nodes 1114112 leaves 169 depth 7 rays 6
+nodes 1179648 leaves 169 depth 6 rays 13
+nodes 1245184 leaves 169 depth 9 rays 4
+nodes 1310720 leaves 169 depth 6 rays 20

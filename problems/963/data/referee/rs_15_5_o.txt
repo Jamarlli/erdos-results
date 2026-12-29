@@ -1,0 +1,11 @@
+### chunk start 2026-12-28T19:25:47+01:00 resume=''
+rsearch n=15 k=5 odd relations=62790 subsets=5005
+RESUME 1,2,3,4,8,5
+END rsearch n=15 k=5 odd nodes=26432 leaves=0 dead odd=1190 excl=3595 subset=10305 cpu=130.3s STOPPED
+### chunk end 2026-12-28T19:38:48+01:00 rc=0
+### chunk start 2026-12-28T19:38:48+01:00 resume='1,2,3,4,8,5'
+rsearch n=15 k=5 odd relations=62790 subsets=5005
+RESUME 1,2,20,3,1,2,0,0,0
+END rsearch n=15 k=5 odd nodes=25792 leaves=0 dead odd=1540 excl=4649 subset=8815 cpu=119.8s STOPPED
+### chunk end 2026-12-28T19:51:50+01:00 rc=0
+### chunk start 2026-12-28T19:51:50+01:00 resume='1,2,20,3,1,2,0,0,0'

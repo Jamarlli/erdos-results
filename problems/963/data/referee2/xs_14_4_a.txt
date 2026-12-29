@@ -1,0 +1,2 @@
+xsearch n=14 k=4 mode=all relations=14378 subsets=2002
+END xsearch n=14 k=4 mode=all nodes=42585 leaves=0 dead gap=0 excl=7628 odd=0 subset=10278 cpu=16.3s

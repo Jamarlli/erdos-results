@@ -1,0 +1,2 @@
+13-subsets of O14 not in the list: 0
+../../data/referee2/win13_51.txt sets 182 {'ray': 156, 'family': 26} missing 0

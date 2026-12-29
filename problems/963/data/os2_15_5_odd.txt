@@ -1,0 +1,32 @@
+### chunk start 2026-12-28T02:43:24+01:00 resume=''
+RESUME 0,8,14,10,5,0
+DONE n=15 k=5 mode=odd nodes=114112 leaves=0 maxdepth=14 ddcalls=114112 maxrays=72 time=428.9s (STOPPED, see RESUME)
+### chunk end 2026-12-28T02:57:36+01:00 rc=0
+### chunk start 2026-12-28T03:03:52+01:00 resume='0,8,14,10,5,0'
+RESUME 0,20,18,11,8,3
+DONE n=15 k=5 mode=odd nodes=67840 leaves=0 maxdepth=14 ddcalls=67840 maxrays=72 time=244.7s (STOPPED, see RESUME)
+### chunk end 2026-12-28T03:18:03+01:00 rc=0
+### chunk start 2026-12-28T08:32:32+01:00 resume='0,20,18,11,8,3'
+RESUME 4,16,10,16,3,5,1,3
+DONE n=15 k=5 mode=odd nodes=190432 leaves=0 maxdepth=14 ddcalls=190432 maxrays=72 time=221.5s (STOPPED, see RESUME)
+### chunk end 2026-12-28T08:46:44+01:00 rc=0
+### chunk start 2026-12-28T08:50:30+01:00 resume='4,16,10,16,3,5,1,3'
+RESUME 6,6,6,0,12,9,0,2,1,0,0,0
+DONE n=15 k=5 mode=odd nodes=109088 leaves=0 maxdepth=14 ddcalls=109088 maxrays=74 time=130.6s (STOPPED, see RESUME)
+### chunk end 2026-12-28T09:04:52+01:00 rc=0
+### chunk start 2026-12-28T09:04:57+01:00 resume='6,6,6,0,12,9,0,2,1,0,0,0'
+RESUME 8,12,2,1,8,0,4,2,0,0
+DONE n=15 k=5 mode=odd nodes=146624 leaves=0 maxdepth=14 ddcalls=146624 maxrays=65 time=177.3s (STOPPED, see RESUME)
+### chunk end 2026-12-28T09:19:10+01:00 rc=0
+### chunk start 2026-12-28T09:19:11+01:00 resume='8,12,2,1,8,0,4,2,0,0'
+RESUME 10,1,13,1,2,0,0
+DONE n=15 k=5 mode=odd nodes=66176 leaves=0 maxdepth=14 ddcalls=66176 maxrays=64 time=80.0s (STOPPED, see RESUME)
+### chunk end 2026-12-28T09:33:22+01:00 rc=0
+### chunk start 2026-12-28T09:33:23+01:00 resume='10,1,13,1,2,0,0'
+RESUME 24,0,7,10,7,0
+DONE n=15 k=5 mode=odd nodes=184768 leaves=0 maxdepth=14 ddcalls=184768 maxrays=80 time=132.1s (STOPPED, see RESUME)
+### chunk end 2026-12-28T09:47:38+01:00 rc=0
+### chunk start 2026-12-28T09:47:40+01:00 resume='24,0,7,10,7,0'
+### chunk start 2026-12-28T11:01:04+01:00 resume='24,0,7,10,7,0'
+DONE n=15 k=5 mode=odd nodes=128609 leaves=0 maxdepth=13 ddcalls=128608 maxrays=97 time=114.1s
+### chunk end 2026-12-28T11:03:26+01:00 rc=0

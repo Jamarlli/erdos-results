@@ -1,0 +1,4 @@
+dissociated 4-subsets of A*: 301 | Tst >= 0: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15]
+case A: valid Ap 3072 | (Ap,B) pairs 0 | special u0 checked 0 | 25-sets with d<=5: 0 []
+case B, o >= 91: 25-sets with d<=5: 0 []
+case B, o <= 100: search nodes 342 | 25-sets with d<=5: 0 [] | 1 s

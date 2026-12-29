@@ -1,0 +1,1 @@
+DONE indep n=14 k=4 mode=all nodes=41932 leaves=0 dead: odd=0 excl=8172 subset=10057 empty=0 time=4.7s

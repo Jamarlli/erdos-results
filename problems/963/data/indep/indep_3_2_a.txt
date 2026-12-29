@@ -1,0 +1,2 @@
+LEAF depth 1 odd_ok 1 point 2,4,6 eqs [+1 +2 -3]
+DONE indep n=3 k=2 mode=all nodes=2 leaves=1 dead: odd=0 excl=0 subset=0 empty=0 time=0.0s

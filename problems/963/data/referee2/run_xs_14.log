@@ -1,0 +1,8 @@
+chunk: END xsearch n=14 k=5 mode=odd nodes=44416 leaves=0 dead gap=0 excl=7534 odd=1422 subset=13105 cpu=44.3s STOPPED state=2,10,4,1,1,7,0,0,0
+chunk: END xsearch n=14 k=5 mode=odd nodes=117056 leaves=0 dead gap=0 excl=21426 odd=3904 subset=34389 cpu=111.9s STOPPED state=4,8,12,10,12,0,2
+chunk: END xsearch n=14 k=5 mode=odd nodes=82944 leaves=0 dead gap=0 excl=16344 odd=2292 subset=23102 cpu=80.7s STOPPED state=4,26,7,7,7,3,0,1,0
+chunk: END xsearch n=14 k=5 mode=odd nodes=72832 leaves=0 dead gap=0 excl=13808 odd=2508 subset=20118 cpu=70.5s STOPPED state=6,6,2,10,10,6,12
+chunk: END xsearch n=14 k=5 mode=odd nodes=277952 leaves=0 dead gap=0 excl=56959 odd=8166 subset=75999 cpu=298.5s STOPPED state=14,12,4
+chunk: END xsearch n=14 k=5 mode=odd nodes=237696 leaves=0 dead gap=0 excl=51429 odd=6694 subset=65268 cpu=265.1s STOPPED state=28,6,3,1,0,3,2,0
+chunk: END xsearch n=14 k=5 mode=odd nodes=82062 leaves=0 dead gap=0 excl=18755 odd=2208 subset=22575 cpu=99.2s state=DONE
+DONE

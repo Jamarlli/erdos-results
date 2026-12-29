@@ -1,0 +1,87 @@
+### chunk start 2026-12-28T20:06:33+01:00 resume=''
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+LEAF depth 13 rays 1 sumrays 1 3 5 7 9 11 13 15 17 19 21 23 27 29 | eqs [+1*9 -1*10 -1*11 +1*12] [+1*6 -1*7 -1*10 +1*11] [+1*5 -1*7 -1*8 +1*10] [+1*4 -1*7 -1*8 +1*11] [+1*7 -1*8 -1*9 +1*10] [+1*5 -1*7 -1*9 +1*11] [+1*3 -1*6 -1*9 +1*12] [+1*2 -1*6 -1*7 +1*11] [+1*1 -1*6 -1*7 +1*12] [+1*2 -1*3 -1*7 +1*8] [+1*3 +1*4 +1*9 -1*14] [+1*4 -1*8 -1*11 +1*14] [+1*11 -1*12 -1*13 +1*14]
+  ray 1 3 5 7 9 11 13 15 17 19 21 23 27 29
+RESUME 0,4,24,6,2,0,6,0
+END xsearch n=14 k=5 mode=odd nodes=79360 leaves=1 dead gap=0 excl=17532 odd=2971 subset=21401 cpu=111.4s STOPPED
+### chunk end 2026-12-28T20:20:15+01:00 rc=0
+### chunk start 2026-12-28T20:20:15+01:00 resume='0,4,24,6,2,0,6,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,6,17,8,8
+END xsearch n=14 k=5 mode=odd nodes=30656 leaves=0 dead gap=0 excl=6232 odd=1124 subset=7948 cpu=43.5s STOPPED
+### chunk end 2026-12-28T20:34:36+01:00 rc=0
+### chunk start 2026-12-28T20:34:46+01:00 resume='0,6,17,8,8'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,8,4,12,6,10,9
+END xsearch n=14 k=5 mode=odd nodes=15552 leaves=0 dead gap=0 excl=3731 odd=501 subset=3813 cpu=20.4s STOPPED
+### chunk end 2026-12-28T20:50:07+01:00 rc=0
+### chunk start 2026-12-28T20:50:13+01:00 resume='0,8,4,12,6,10,9'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,8,10,12,8,5,2
+END xsearch n=14 k=5 mode=odd nodes=8512 leaves=0 dead gap=0 excl=1839 odd=231 subset=2219 cpu=12.7s STOPPED
+### chunk end 2026-12-28T21:04:30+01:00 rc=0
+### chunk start 2026-12-28T21:04:37+01:00 resume='0,8,10,12,8,5,2'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,12,0,0,7,2,3,2
+END xsearch n=14 k=5 mode=odd nodes=22208 leaves=0 dead gap=0 excl=5304 odd=737 subset=5426 cpu=34.0s STOPPED
+### chunk end 2026-12-28T21:18:59+01:00 rc=0
+### chunk start 2026-12-28T21:19:03+01:00 resume='0,12,0,0,7,2,3,2'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,18,0,2,0,4,0,2,0,4,5,0
+END xsearch n=14 k=5 mode=odd nodes=27072 leaves=0 dead gap=0 excl=6238 odd=809 subset=6846 cpu=43.2s STOPPED
+### chunk end 2026-12-28T21:33:41+01:00 rc=0
+### chunk start 2026-12-28T21:33:43+01:00 resume='0,18,0,2,0,4,0,2,0,4,5,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,20,4,0,9,1,1
+END xsearch n=14 k=5 mode=odd nodes=29696 leaves=0 dead gap=0 excl=6462 odd=937 subset=7665 cpu=40.3s STOPPED
+### chunk end 2026-12-28T21:47:53+01:00 rc=0
+### chunk start 2026-12-28T21:47:54+01:00 resume='0,20,4,0,9,1,1'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,20,14,12,0,4,3
+END xsearch n=14 k=5 mode=odd nodes=11456 leaves=0 dead gap=0 excl=2195 odd=383 subset=2741 cpu=16.8s STOPPED
+### chunk end 2026-12-28T22:01:57+01:00 rc=0
+### chunk start 2026-12-28T22:02:00+01:00 resume='0,20,14,12,0,4,3'
+### chunk start 2026-12-28T22:11:03+01:00 resume='0,20,14,12,0,4,3'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 0,22,14,4,6,0,8,1,0
+END xsearch n=14 k=5 mode=odd nodes=16128 leaves=0 dead gap=0 excl=3465 odd=418 subset=3983 cpu=23.8s STOPPED
+### chunk end 2026-12-28T22:25:01+01:00 rc=0
+### chunk start 2026-12-28T22:25:11+01:00 resume='0,22,14,4,6,0,8,1,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+### chunk end 2026-12-28T22:40:15+01:00 rc=124
+### chunk start 2026-12-28T22:41:56+01:00 resume='0,22,14,4,6,0,8,1,0'
+### chunk start 2026-12-28T22:53:15+01:00 resume='0,22,14,4,6,0,8,1,0'
+### chunk start 2026-12-28T22:56:01+01:00 resume='0,22,14,4,6,0,8,1,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 2,10,4,1,1,7,0,0,0
+END xsearch n=14 k=5 mode=odd nodes=44416 leaves=0 dead gap=0 excl=7534 odd=1422 subset=13105 cpu=44.3s STOPPED
+### chunk end 2026-12-28T23:07:42+01:00 rc=0
+### chunk start 2026-12-28T23:07:42+01:00 resume='2,10,4,1,1,7,0,0,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 4,8,12,10,12,0,2
+END xsearch n=14 k=5 mode=odd nodes=117056 leaves=0 dead gap=0 excl=21426 odd=3904 subset=34389 cpu=111.9s STOPPED
+### chunk end 2026-12-28T23:19:23+01:00 rc=0
+### chunk start 2026-12-28T23:19:24+01:00 resume='4,8,12,10,12,0,2'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 4,26,7,7,7,3,0,1,0
+END xsearch n=14 k=5 mode=odd nodes=82944 leaves=0 dead gap=0 excl=16344 odd=2292 subset=23102 cpu=80.7s STOPPED
+### chunk end 2026-12-28T23:31:05+01:00 rc=0
+### chunk start 2026-12-28T23:31:06+01:00 resume='4,26,7,7,7,3,0,1,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 6,6,2,10,10,6,12
+END xsearch n=14 k=5 mode=odd nodes=72832 leaves=0 dead gap=0 excl=13808 odd=2508 subset=20118 cpu=70.5s STOPPED
+### chunk end 2026-12-28T23:42:47+01:00 rc=0
+### chunk start 2026-12-28T23:42:48+01:00 resume='6,6,2,10,10,6,12'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 14,12,4
+END xsearch n=14 k=5 mode=odd nodes=277952 leaves=0 dead gap=0 excl=56959 odd=8166 subset=75999 cpu=298.5s STOPPED
+### chunk end 2026-12-28T23:54:28+01:00 rc=0
+### chunk start 2026-12-28T23:54:29+01:00 resume='14,12,4'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+RESUME 28,6,3,1,0,3,2,0
+END xsearch n=14 k=5 mode=odd nodes=237696 leaves=0 dead gap=0 excl=51429 odd=6694 subset=65268 cpu=265.1s STOPPED
+### chunk end 2026-12-29T00:06:09+01:00 rc=0
+### chunk start 2026-12-29T00:06:10+01:00 resume='28,6,3,1,0,3,2,0'
+xsearch n=14 k=5 mode=odd relations=38038 subsets=3003
+END xsearch n=14 k=5 mode=odd nodes=82062 leaves=0 dead gap=0 excl=18755 odd=2208 subset=22575 cpu=99.2s
+### chunk end 2026-12-29T00:12:07+01:00 rc=0

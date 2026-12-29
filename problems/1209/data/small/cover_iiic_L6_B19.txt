@@ -1,0 +1,2 @@
+L=6 B=19 primes_used=7 divisors_used=[1, 2, 6]
+P_cover=17509/23205

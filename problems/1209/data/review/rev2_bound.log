@@ -1,0 +1,8 @@
+P=1000: primes=168  S_lower(x+x^2/2) >= 9.110121  S_lower(x) >= 8.390386
+   rigorous: prod < 10^-3 (with x^2/2 term), < 10^-3 (with -x alone);  float log10 prod = -4.0298
+P=10000: primes=1229  S_lower(x+x^2/2) >= 38.174661  S_lower(x) >= 35.716601
+   rigorous: prod < 10^-16 (with x^2/2 term), < 10^-15 (with -x alone);  float log10 prod = -16.7656
+P=100000: primes=9592  S_lower(x+x^2/2) >= 244.100012  S_lower(x) >= 228.796994
+   rigorous: prod < 10^-106 (with x^2/2 term), < 10^-99 (with -x alone);  float log10 prod = -107.0628
+P=1000000: primes=78498  S_lower(x+x^2/2) >= 1674.755324  S_lower(x) >= 1573.107083
+   rigorous: prod < 10^-727 (with x^2/2 term), < 10^-683 (with -x alone);  float log10 prod = -734.0607

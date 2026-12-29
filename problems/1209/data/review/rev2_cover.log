@@ -1,0 +1,6 @@
+odd primes with cycle | 12: 236
+primes used = 237
+P_cover = 0.760587044193822, 1 - P_cover = 0.239412955806178
+1 - P_cover < 0.2394130 : True
+author fraction equal: True
+trivial classes only (n even or n = -x mod p with L_p = 1): upper density <= 0.249606

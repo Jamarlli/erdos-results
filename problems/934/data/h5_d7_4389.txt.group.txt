@@ -1,0 +1,9 @@
+group meta_209_6_12, order 1254, spec ('meta', 209, 6, 12), direct factor None
+base group: pairs (a,b), a in Z_209, b in Z_6, (a,b)(c,d) = (a + 12^b c mod 209, b + d mod 6)
+generator index 1059 = base (a=176, b=3), extra factor 0
+generator index 1063 = base (a=177, b=1), extra factor 0
+generator index 857 = base (a=142, b=5), extra factor 0
+generator index 863 = base (a=143, b=5), extra factor 0
+generator index 991 = base (a=165, b=1), extra factor 0
+generator index 358 = base (a=59, b=4), extra factor 0
+generator index 440 = base (a=73, b=2), extra factor 0

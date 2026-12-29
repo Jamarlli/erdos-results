@@ -1,0 +1,9 @@
+group meta_195_6_56, order 1170, spec ('meta', 195, 6, 56), direct factor None
+base group: pairs (a,b), a in Z_195, b in Z_6, (a,b)(c,d) = (a + 56^b c mod 195, b + d mod 6)
+generator index 243 = base (a=40, b=3), extra factor 0
+generator index 303 = base (a=50, b=3), extra factor 0
+generator index 933 = base (a=155, b=3), extra factor 0
+generator index 293 = base (a=48, b=5), extra factor 0
+generator index 253 = base (a=42, b=1), extra factor 0
+generator index 224 = base (a=37, b=2), extra factor 0
+generator index 502 = base (a=83, b=4), extra factor 0

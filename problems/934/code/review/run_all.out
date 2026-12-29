@@ -1,0 +1,24 @@
+== h5_d6_2160.txt t=5
+N=720 E=2160 mindeg=6 maxdeg=6
+unordered pairs (incl. equal) histogram of min endpoint distance: 0:12960 1:54000 2:265680 3:1060920 4:940320
+max=4 pairs_with_min>=t: 0
+PASS: no two edges at distance >= 5, so h_5(6) >= 2161
+exit 0
+== h5_d6_2160.txt t=4 (control)
+max=4 pairs_with_min>=t: 940320
+FAIL: HasFarEdges G 4 holds
+exit 0
+== h5_d7_4389.txt t=5
+N=1254 E=4389 mindeg=7 maxdeg=7
+unordered pairs (incl. equal) histogram of min endpoint distance: 0:30723 1:158004 2:940500 3:4469256 4:4035372
+max=4 pairs_with_min>=t: 0
+PASS: no two edges at distance >= 5, so h_5(7) >= 4390
+exit 0
+== h5_d7_4389.txt t=4 (control)
+max=4 pairs_with_min>=t: 4035372
+FAIL: HasFarEdges G 4 holds
+exit 0
+group order 720 N 720 |S| 6 cayley edges 2160 cert edges 2160 E 2160
+MATCH
+group order 1254 N 1254 |S| 7 cayley edges 4389 cert edges 4389 E 4389
+MATCH

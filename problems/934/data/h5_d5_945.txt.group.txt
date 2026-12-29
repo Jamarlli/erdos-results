@@ -1,0 +1,7 @@
+group meta_63_6_44, order 378, spec ('meta', 63, 6, 44), direct factor None
+base group: pairs (a,b), a in Z_63, b in Z_6, (a,b)(c,d) = (a + 44^b c mod 63, b + d mod 6)
+generator index 339 = base (a=56, b=3), extra factor 0
+generator index 170 = base (a=28, b=2), extra factor 0
+generator index 214 = base (a=35, b=4), extra factor 0
+generator index 199 = base (a=33, b=1), extra factor 0
+generator index 95 = base (a=15, b=5), extra factor 0

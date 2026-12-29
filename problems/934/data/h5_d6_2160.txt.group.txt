@@ -1,0 +1,8 @@
+group meta_90_8_17, order 720, spec ('meta', 90, 8, 17), direct factor None
+base group: pairs (a,b), a in Z_90, b in Z_8, (a,b)(c,d) = (a + 17^b c mod 90, b + d mod 8)
+generator index 158 = base (a=19, b=6), extra factor 0
+generator index 714 = base (a=89, b=2), extra factor 0
+generator index 112 = base (a=14, b=0), extra factor 0
+generator index 608 = base (a=76, b=0), extra factor 0
+generator index 203 = base (a=25, b=3), extra factor 0
+generator index 205 = base (a=25, b=5), extra factor 0
